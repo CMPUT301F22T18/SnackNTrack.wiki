@@ -1,10 +1,11 @@
+## Team Meeting 0 - September 30, 2022
 ### Attendees
-- [ ] Areeba
-- [ ] Casper
-- [ ] Duc
-- [ ] Charlotte
-- [ ] Purna
-- [ ] Mark
+- [x] Areeba
+- [x] Casper
+- [x] Duc
+- [x] Charlotte
+- [x] Purna
+- [x] Mark
 
 ### Meeting Achievements
 * Made doc/team.txt page
