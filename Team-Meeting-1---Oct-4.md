@@ -1,4 +1,4 @@
-# Team Meeting 0 - September 30, 2022
+# Team Meeting 1 - October 4, 2022
 ## Attendees
 - [x] Areeba
 - [x] Casper
