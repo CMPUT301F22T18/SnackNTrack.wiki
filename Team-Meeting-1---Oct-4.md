@@ -16,6 +16,7 @@
 # During meeting
 * Reading user stories/problem description
 	* Starting basic descriptions of objects, questions for TA in shared [doc](https://docs.google.com/document/d/1vqND_TTMFeizvTLRKx_4JwEKZHQW0piLoVLpCDuOBUc/edit?pli=1)
+	* [Made rough planning sketches](https://drive.google.com/file/d/1PjVK7132WuAHXHrZfO0v-xBYpjib2ex4/view?usp=sharing)
 * Asking clarification questions to TA, questions to forward to client/professor (Ken)
 * Discussing future meetings (out of lab time)
 	* 1st meeting: date TBD
