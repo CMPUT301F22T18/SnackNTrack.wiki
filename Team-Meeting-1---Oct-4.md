@@ -26,6 +26,6 @@
 
 ## Main roles assigned
 * UI: Duc, Mark
-* Wiki: Casper, Mark
-* Project space/repo/backlog: Duc
+* Project backlog, wiki: Casper, Mark
+* Project space (i.e. in Android Studio): Duc
 * UML, CRC: Areeba, Casper, Charlotte, Purna
