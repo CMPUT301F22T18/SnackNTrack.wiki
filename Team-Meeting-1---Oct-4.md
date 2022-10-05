@@ -15,8 +15,8 @@
 
 # During meeting
 * Reading user stories/problem description
-	* Making quick classes descriptions in shared [doc](https://docs.google.com/document/d/1vqND_TTMFeizvTLRKx_4JwEKZHQW0piLoVLpCDuOBUc/edit?pli=1)
-* Asking clarification questions to TA
+	* Starting basic descriptions of objects, questions for TA in shared [doc](https://docs.google.com/document/d/1vqND_TTMFeizvTLRKx_4JwEKZHQW0piLoVLpCDuOBUc/edit?pli=1)
+* Asking clarification questions to TA, questions to forward to client/professor (Ken)
 * Discussing future meetings
 	* 1st meeting: date TBD
 		* UI planning - everyone will help to create wireframes/doodles of app
