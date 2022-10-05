@@ -16,7 +16,7 @@
 # During meeting
 * Reading user stories/problem description
 	* Making quick classes descriptions in shared doc
-* Asking questions to TA
+* Asking clarification questions to TA
 * Discussing future meetings
 	* 1st meeting: date TBD
 		* UI planning - everyone will help to create wireframes/doodles of app
