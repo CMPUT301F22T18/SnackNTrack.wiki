@@ -1,0 +1,31 @@
+# Team Meeting 0 - September 30, 2022
+## Attendees
+- [x] Areeba
+- [x] Casper
+- [x] Duc
+- [x] Charlotte
+- [x] Purna
+- [x] Mark
+
+# Standup Progress/Updates, Difficulties
+* Duc
+	* Initialize repository
+* Everyone
+	* Added our respective names for Project Part 1
+
+# During meeting
+* Reading user stories/problem description
+	* Making quick classes descriptions in shared doc
+* Asking questions to TA
+* Discussing future meetings
+	* 1st meeting: date TBD
+		* UI planning - everyone will help to create wireframes/doodles of app
+		* After meeting, UI/UML/CRC teams will meet on their own to finish
+	* 2nd meeting: date TBD
+		* Show each other our work, finalize for part 2 submission
+
+## Main roles assigned
+* UI: Duc, Mark
+* Wiki: Casper, Mark
+* Project space/repo/backlog: Duc
+* UML, CRC: Areeba, Casper, Charlotte, Purna
