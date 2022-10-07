@@ -1,4 +1,4 @@
-# Team Meeting 2 - October 6, 2022
+# Team Meeting 3 - October 11, 2022
 ## Attendees
 - [] Areeba
 - [] Casper
