@@ -25,7 +25,8 @@
 	* Create Figma prototypes from whiteboard meeting
 * CRC Cards: Areeba, Charlotte
 	* Will polish CRC cards as needed
-* Everyone will give text updates on Discord and finalize Project Part 2 materials on Tuesday.
+* Everyone will give text updates on Discord over next days
+	* We will finalize Project Part 2 materials on Tuesday.
 
 ### Main roles assigned (updated)
 * UI: Duc, Mark
