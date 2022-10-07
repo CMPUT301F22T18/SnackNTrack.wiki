@@ -13,7 +13,7 @@
 
 # During meeting
 * Met on Discord
-* Everyone collaborated on FigJam to create basic UI wireframes of app
+* Everyone collaborated on [FigJam](https://www.figma.com/file/YPpOOr3eaCovkfpf18NhfB/301-Initial-UI-Wireframes---Oct-6?node-id=0%3A1) to create basic UI wireframes of app
 * FigJam whiteboard was also used to create basic CRC cards
 	* Hence we have planned classes and layout for UI team to create proper mockups
 
