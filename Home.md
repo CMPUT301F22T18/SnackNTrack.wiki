@@ -9,7 +9,7 @@ To assist in meal planning, we want a mobile application that allows one to trac
 # Members
 
 | Name               | CCID     | Github        |
-|-----------------------------------------------|
+|--------------------|----------|---------------|
 | Areeba Fazal       | afazal   | Areeba-F      |
 | Duc Ho             | dtho     | TienDucHo     |
 | Charlotte Kalutycz | kalutycz | CharlotteTag  |
