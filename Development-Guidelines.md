@@ -27,7 +27,7 @@ We have different kinds of issues:
 - Refine: For issues related to refining already working code for better code quality.
 - Abandoned: We shall no longer be working on this issue.
 
-**Keep in mind that just being close to the deadline does not make an issue "Urgent". The issue has to be unexpected (might be a bug or a requirement done wrong), close to the deadline, and has significant impact on the project**
+*Keep in mind that just being close to the deadline does not make an issue "Urgent". The issue has to be unexpected (might be a bug or a requirement done wrong), close to the deadline, and has significant impact on the project*
 
 ### Labels
 
