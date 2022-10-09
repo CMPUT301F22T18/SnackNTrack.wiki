@@ -1,3 +1,5 @@
+## Table of Contents
+
 - [Home]()
 - [Development Guidelines]()
 - [Meeting Minutes]()
