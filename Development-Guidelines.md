@@ -20,8 +20,8 @@ Currently, we have 5 kinds of status. The name of each is self-explanatory:
 ### Types
 
 We have different kinds of issues:
-- **Documentation**: For any issue that is not code related.
-- **Bug**: Reporting a bug.
+- ***Documentation***: For any issue that is not code related.
+- ***Bug***: Reporting a bug.
 - **Urgent**: For unexpected problems that need to be fixed as soon as possible.
 - **Enhancement**: For newly proposed features that are not required by the description.
 - **Refine**: For issues related to refining already working code for better code quality.
