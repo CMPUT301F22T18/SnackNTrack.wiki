@@ -8,14 +8,14 @@ To assist in meal planning, we want a mobile application that allows one to trac
 
 # Members
 
-| Name               |
-|------------------------
-| Areeba Fazal       |
-| Duc Ho             |
-| Charlotte Kalutycz |
-| Mark Maligalig     |
-| Casper Nguyen      |
-| Purna Hariharan    |
+| Name               | CCID     | Github        |
+|-----------------------------------------------|
+| Areeba Fazal       | afazal   | Areeba-F      |
+| Duc Ho             | dtho     | TienDucHo     |
+| Charlotte Kalutycz | kalutycz | CharlotteTag  |
+| Mark Maligalig     | maligali | mark8m        |
+| Casper Nguyen      | hoangtru | SCWinter259   |
+| Purna Hariharan    | purnapus | Purnapushkala |
 
 
 
