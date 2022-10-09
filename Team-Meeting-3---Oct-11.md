@@ -1,11 +1,11 @@
 # Team Meeting 3 - October 11, 2022
 ## Attendees
-- [] Areeba
-- [] Casper
-- [] Charlotte
-- [] Duc
-- [] Mark
-- [] Purna
+- [x] Areeba
+- [x] Casper
+- [x] Charlotte
+- [x] Duc
+- [x] Mark
+- [x] Purna
 
 # Standup Progress/Updates, Difficulties
 * Everyone
