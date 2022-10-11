@@ -9,8 +9,9 @@ Below are some ideas, will finalize later:
 - Everyone will make their own branch, and the pull request will be to the development branch. Duc is the only one touching the main branch.
 - Require review before merging.
 - The use of git rebase is required to avoid messing up the history.
-- The git work process
-- Process of reporting issues
+- The git work process.
+- Process of reporting issues.
+- Avoid the use of deprecated features.
 
 ## Understanding our Github
 
