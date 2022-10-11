@@ -3,3 +3,4 @@ All team meetings are accessible here.
 * [Team Meeting 0 - Sep 30](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-0---Sep-30)
 * [Team Meeting 1 - Oct 4](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-1---Oct-4)
 * [Team Meeting 2 - Oct 6](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-2---Oct-6)
+* [Team Meeting 3 - Oct 11](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-3---Oct-11)
