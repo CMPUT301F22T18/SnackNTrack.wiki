@@ -4,6 +4,14 @@ This page contains a set of guidelines and conventions for the entire developmen
 
 ## Development Process
 
+Below are some ideas, will finalize later:
+- Sprint meetings.
+- Everyone will make their own branch, and the pull request will be to the development branch. Duc is the only one touching the main branch.
+- Require review before merging.
+- The use of git rebase is required to avoid messing up the history.
+- The git work process
+- Process of reporting issues
+
 ## Understanding our Github
 
 Github is the control center of our project, and we would like everyone, especially developers, to understand it in and out. Remember that status, type, label, and milestones are all used on issues and that we reference issues when those are brought up.
