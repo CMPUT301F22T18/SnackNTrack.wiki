@@ -1,6 +1,6 @@
 ## About
 
-This page contains a set of guidelines and conventions for the entire development process.
+This page contains a set of guidelines and conventions for the entire development process. There may be additional points along the way.
 
 ## Development Process
 
