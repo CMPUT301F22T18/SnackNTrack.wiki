@@ -1,4 +1,4 @@
-All team meetings are accessible here.
+All team meetings/meeting minutes are accessible here.
 ***
 * [Team Meeting 0 - Sep 30](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-0---Sep-30)
 * [Team Meeting 1 - Oct 4](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-1---Oct-4)
