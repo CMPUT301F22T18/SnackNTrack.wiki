@@ -40,6 +40,12 @@ We have different kinds of issues:
 
 ### Labels
 
+We have different kinds of labels for each issue:
+- ***half-way checkpoint***: For user stories that we have to present at half-way checkpoint (part 3)
+- ***help needed***: When you took too much time on an issue and you are not coming up with a solution, you can post an issue with this tag (an with description as detailed as possible) to ask for help.
+- ***Risk Level: Low/Medium/High***: Used for risk analysis. The more risk the feature has (i.e. if this feature breaks, many others will), the higher the risk level.
+- ***Size: 1/3/5/8***:
+
 ### Milestones
 
 ## Conventions
