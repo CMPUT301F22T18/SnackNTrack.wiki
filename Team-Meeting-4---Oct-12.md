@@ -9,7 +9,10 @@
 
 # During meeting
 * Met on Discord
-* Assigning story points and risk level to user stories in backlog together
+* Assigning labels on backlog:
+	* Risk level
+	* Story points (size)
+	* Part of half-way checkpoint or not
 
 # Todos
 ## In time for Project Part 2 deadline (2 days!)
