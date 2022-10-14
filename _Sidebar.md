@@ -6,5 +6,5 @@
 - [Product Backlog](https://github.com/orgs/CMPUT301F22T18/projects/1)
 - [Storyboard, Wireframes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/User-Interface-Mock-ups-and-Storyboard)
 - [CRC Cards](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/CRC-Cards)
-- [UML]()
+- [UML](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/UML)
 - [App Demo]()
