@@ -103,8 +103,7 @@ Comments: String
 
 [![Meal Plan Delete](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)
 
-
-
-## Shopping List
-
-[![Shopping List Flow](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)
+**Adding/Editing Meal Plan input requirements**
+Meal: String
+Number of servings (user): only accepts integers
+Users can add existing recipes or individual ingredients from their storage to the meal plan (both a recipe and ingredient was added in the mock-up).
