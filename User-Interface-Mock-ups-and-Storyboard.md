@@ -37,6 +37,7 @@ Used for viewing the list of recipes the user made, adding a recipe, editing a r
 ## Meal Plans
 Used to viewing the list of meal plans the user made for each day, adding a plan, adding ingredients and recipes into the meal plans, editing a meal plan, deleting a meal plan
 
+[![Meal Plans - All](https://user-images.githubusercontent.com/21103646/195929888-b98061b4-025a-4288-b6b6-86f8511488d5.svg)](https://user-images.githubusercontent.com/21103646/195929888-b98061b4-025a-4288-b6b6-86f8511488d5.svg)
 
 
 ## Shopping List
