@@ -24,7 +24,12 @@ Used for viewing the list of recipes the user made, adding a recipe, editing a r
 ## Meal Plans
 Used to viewing the list of meal plans the user made for each day, adding a plan, adding ingredients and recipes into the meal plans, editing a meal plan, deleting a meal plan
 
-
+![Recipe Add-1](https://user-images.githubusercontent.com/21103646/195920588-77c794bf-f4b1-4906-af63-9e0c3b13575b.svg)
+![Recipe Edit](https://user-images.githubusercontent.com/21103646/195920590-47fa0516-d553-44d8-8811-3698cfd7154e.svg)
+![Recipe Post Add](https://user-images.githubusercontent.com/21103646/195920594-58987c36-1aff-44ca-93c5-e4ab51a39a9d.svg)
+![Recipe View](https://user-images.githubusercontent.com/21103646/195920595-5c6b936c-1e43-4ef0-8290-661e230e94d2.svg)
+![Recipe](https://user-images.githubusercontent.com/21103646/195920596-fe4e4df2-0442-4715-a96d-66250c538166.svg)
+![Recipe Add](https://user-images.githubusercontent.com/21103646/195920599-bd093687-78f0-44e3-a76d-fb3b0ef85db9.svg)
 
 ## Shopping List
 Used to viewing the list of missing ingredients from the storage that are necessary to fulfill a meal plan, noting an ingredient has been bought, and transferring the bought ingredients to the storage.
