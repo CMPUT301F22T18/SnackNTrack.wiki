@@ -1,5 +1,5 @@
 # In this page
-1. [Tool(s) used] #(Tool(s)-used)
+1. [Tool(s) used] (#Tool(s)-used)
 
 # Tool(s) used
 *Figma*
