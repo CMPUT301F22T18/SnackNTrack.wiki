@@ -113,8 +113,4 @@ Here is a flow map showing all the usage flows. At the end of each section, we d
 
 ## Shopping List
 
-
-
-## Shopping List
-
 [![Shopping List Flow](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)
