@@ -31,15 +31,11 @@ Used for viewing the list of ingredients currently in storage, adding an ingredi
 ## Recipes
 Used for viewing the list of recipes the user made, adding a recipe, editing a recipe, deleting a recipe
 
-
-
-
-
+[![Recipes - All](https://user-images.githubusercontent.com/21103646/195929454-adf5b650-df8c-42e9-ad1c-97a97d543353.svg)](https://user-images.githubusercontent.com/21103646/195929454-adf5b650-df8c-42e9-ad1c-97a97d543353.svg)
 
 
 ## Meal Plans
 Used to viewing the list of meal plans the user made for each day, adding a plan, adding ingredients and recipes into the meal plans, editing a meal plan, deleting a meal plan
-
 
 
 
