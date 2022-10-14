@@ -67,6 +67,7 @@ Here is a flow map showing all the usage flows. Each section will detail what us
 [![Ingredients Editting and Deleting](https://user-images.githubusercontent.com/21103646/195939842-324de5b2-2e97-48b8-9e29-4c6cfe66e7b8.png)](https://user-images.githubusercontent.com/21103646/195939842-324de5b2-2e97-48b8-9e29-4c6cfe66e7b8.png)
 
 **Viewing Ingredients user selection requirements**
+
 Sort by: Dropdown menu (Description, Best Before, Location, Category)
 
 **Adding/Editing Ingredient user input requirements**
