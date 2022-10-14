@@ -114,3 +114,8 @@ Here is a flow map showing all the usage flows. At the end of each section, we d
 ## Shopping List
 
 [![Shopping List Flow](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)
+**Viewing Shopping List user selection requirements**
+
+* Sort by: Dropdown menu (Description, Category)
+* Users do not add items/ingredients directly to shopping list. Items appear on the shopping list based on the user’s meal plans and storage (i.e., items on list are items that the user needs to buy to fulfill their meal plans).
+* “Add to storages” button is usable when user checks items off their shopping list.
