@@ -4,7 +4,7 @@
 - [Development Guidelines](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines)
 - [Meeting Minutes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Reference:-Team-Meetings)
 - [Product Backlog](https://github.com/orgs/CMPUT301F22T18/projects/1)
-- [Wireframes]()
+- [Storyboard, Wireframes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/User-Interface-Mock-ups-and-Storyboard)
 - [CRC Cards](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/CRC-Cards)
 - [UML]()
 - [App Demo]()
