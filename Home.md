@@ -17,6 +17,19 @@ To assist in meal planning, we want a mobile application that allows one to trac
 | Casper Nguyen      | hoangtru | SCWinter259   |
 | Purna Hariharan    | purnapus | Purnapushkala |
 
+# Development Guidelines
+
+# Meeting Minutes
+
+# Product Backlog
+
+# Storyboard and Wireframes
+
+# CRC Cards
+
+# UML
+
+# App Demo
 
 
 
