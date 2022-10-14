@@ -51,7 +51,7 @@ Used to viewing the list of missing ingredients from the storage that are necess
 
 ## Flow Overview
 
-Here is a flow map showing all the usage flows.
+Here is a flow map showing all the usage flows. Each section will detail what users can input/select where user inputs are given.
 
 [![Flow Overview](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)
 
