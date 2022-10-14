@@ -3,7 +3,7 @@
 - [x] Areeba
 - [x] Casper
 - [x] Charlotte
-- [x] Duc (sick, attending virtually)
+- [ ] Duc (sick)
 - [x] Mark
 - [x] Purna
 
