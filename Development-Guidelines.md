@@ -50,6 +50,15 @@ We have different kinds of labels for each issue:
 
 We currently have 3 milestones for documentation and 4 milestones for app implementation:
 - For documentation:
-  - abc
+  - ***Project Part 2: Preparation***
+  - ***Project Part 3: Half-way Checkpoint***
+  - ***Project Part 4: Final Checkpoint***
+- For app implementation:
+  - ***User Story: Ingredient Storage***
+  - ***User Story: Recipes***
+  - ***User Story: Meal Plan***
+  - ***User Story: Shopping List***
 
 ## Conventions
+
+We are required to follow some coding conventions
