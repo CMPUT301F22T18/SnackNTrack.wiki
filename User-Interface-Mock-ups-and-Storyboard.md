@@ -13,6 +13,7 @@
 
 # Mockups
 Related screens from the mockup in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1).
+Click on the image for full screen.
 ## Home Page
 Used to prompt user for which screen to see at the beginning of the app
 
