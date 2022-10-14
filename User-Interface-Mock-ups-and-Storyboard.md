@@ -109,3 +109,12 @@ Here is a flow map showing all the usage flows. At the end of each section, we d
 * Meal: String
 * Number of servings (person icon): only accepts integers
 * Users can add existing recipes or individual ingredients from their storage to the meal plan (both a recipe and ingredient was added in the mock-up).
+
+
+## Shopping List
+
+
+
+## Shopping List
+
+[![Shopping List Flow](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)
