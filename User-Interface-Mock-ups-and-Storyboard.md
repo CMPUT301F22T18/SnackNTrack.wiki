@@ -24,25 +24,7 @@ Used to prompt user for which screen to see at the beginning of the app
 Used for viewing the list of ingredients currently in storage, adding an ingredient to the storage, editing an ingredient's detail, deleting the ingredients from the list
 
 
-![Ingredient Storage](https://user-images.githubusercontent.com/21103646/195920348-a937aee5-5afe-4fd6-862c-ff331afdd6cf.svg)
-
-
-![Ingredient Add](https://user-images.githubusercontent.com/21103646/195920351-e00be904-1f48-4f55-99c1-d39ac30c770f.svg)
-
-
-![Ingredient Adding](https://user-images.githubusercontent.com/21103646/195920352-692bcfb1-6138-4ae3-b555-30f221166c9f.svg)
-
-
-![Ingredient Post-add](https://user-images.githubusercontent.com/21103646/195920343-5a1409c4-d349-495e-8ef0-e3e79a4b723a.svg)
-
-
-![Edit](https://user-images.githubusercontent.com/21103646/195920785-da0f3416-89b7-4ff5-b106-52469b17cd56.svg)
-
-
-![Edit-1](https://user-images.githubusercontent.com/21103646/195920788-0119c58a-3b49-46ca-a1d8-97e56be5d82b.svg)
-
-
-![Ingredient Post-delete](https://user-images.githubusercontent.com/21103646/195920347-293d12f3-2e2d-4797-a889-3f1fd810aa5c.svg)
+![Ingredients - All](https://user-images.githubusercontent.com/21103646/195926358-744a5065-2523-46a0-b3df-fa5caa780cd9.svg)
 
 
 ## Recipes
