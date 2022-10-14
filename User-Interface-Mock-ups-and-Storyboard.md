@@ -81,4 +81,4 @@ Here is a flow map showing all the usage flows.
 [![Meal Plans Scale](https://user-images.githubusercontent.com/21103646/195944808-eb5a01dc-286c-4cff-8cd4-ba04d0b095e2.png)](https://user-images.githubusercontent.com/21103646/195944808-eb5a01dc-286c-4cff-8cd4-ba04d0b095e2.png)
 
 
-
+[![Meal Plan Delete](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)
