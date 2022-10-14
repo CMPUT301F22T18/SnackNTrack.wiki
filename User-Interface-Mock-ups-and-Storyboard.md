@@ -64,6 +64,6 @@ Here is a flow map showing all the usage flows.
 
 ## Recipes
 
-[![Recipes Adding](https://user-images.githubusercontent.com/21103646/195940721-7af51897-9b16-49a1-b14e-73d43732697a.png)](https://user-images.githubusercontent.com/21103646/195940721-7af51897-9b16-49a1-b14e-73d43732697a.png)
+[![Recipes Adding](https://user-images.githubusercontent.com/21103646/195941601-e0ee1ba1-b352-48db-aa9c-1824267d437e.png)](https://user-images.githubusercontent.com/21103646/195941601-e0ee1ba1-b352-48db-aa9c-1824267d437e.png)
 
 
