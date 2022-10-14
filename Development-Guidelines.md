@@ -5,13 +5,19 @@ This page contains a set of guidelines and conventions for the entire developmen
 ## Development Process
 
 Below are some ideas, will finalize later:
-- Sprint meetings.
 - Everyone will make their own branch, and the pull request will be to the development branch. Duc is the only one touching the main branch.
 - Require review before merging.
 - The use of git rebase is required to avoid messing up the history.
 - The git work process.
 - Process of reporting issues.
-- Avoid the use of deprecated features.
+
+### Meetings
+
+We conduct weekly sprint meetings with our TA. In every meeting, we answer some questions: What have we done last week? What is our plan for the next week? What are the blockers? We ask TA questions at the end of each meeting.
+
+Based on specific situations, we might divide our team into smaller teams and conduct meetings for those teams. Usually, they are work sessions and do not have a meeting minute.
+
+### Git/Github Work Process
 
 ## Understanding our Github
 
@@ -61,4 +67,4 @@ We currently have 3 milestones for documentation and 4 milestones for app implem
 
 ## Conventions
 
-We are required to follow some coding conventions
+- In 2019, Google introduced AndroidX, which contains new packages and certain new coding practices. Along with it, some Android methods/features are deprecated, presented in Android Studio with an ugly cross through them. We have agreed not to use such methods/features.
