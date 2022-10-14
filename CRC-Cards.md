@@ -2,6 +2,13 @@
 
 ### About
 
+Document your initial object-oriented analysis using CRC cards, focusing on the most important anticipated classes, their responsibilities, and collaborators.
+
+#### Tool used
+
+- [CRC Maker](https://echeung.me/crcmaker/)
+
+#### Files
 * PDF: [CRC Cards.pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9769822/CRC.Cards.pdf)
 * Images: [CRC_Cards.zip](https://github.com/CMPUT301F22T18/SnackNTrack/files/9769833/CRC_Cards.zip)
 
