@@ -19,17 +19,31 @@ To assist in meal planning, we want a mobile application that allows one to trac
 
 # Development Guidelines
 
+This page contains development guidelines for the whole project, including step-by-step instructions and rules for developers, and detailed documentation of the project's Github.
+
+[Development Guidelines](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines)
+
 # Meeting Minutes
+
+[Meeting Minutes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Reference:-Team-Meetings)
 
 # Product Backlog
 
+[Product Backlog](https://github.com/orgs/CMPUT301F22T18/projects/1)
+
 # Storyboard and Wireframes
+
+[Storyboard, Wireframes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/User-Interface-Mock-ups-and-Storyboard)
 
 # CRC Cards
 
+[CRC Cards](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/CRC-Cards)
+
 # UML
+
+[UML](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/UML)
 
 # App Demo
 
-
+[App Demo](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/App-Demo)
 
