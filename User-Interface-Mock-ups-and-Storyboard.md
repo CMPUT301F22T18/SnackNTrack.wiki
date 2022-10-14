@@ -44,7 +44,7 @@ Used to viewing the list of meal plans the user made for each day, adding a plan
 Used to viewing the list of missing ingredients from the storage that are necessary to fulfill a meal plan, noting an ingredient has been bought, and transferring the bought ingredients to the storage.
 
 
-![Shopping List - All](https://user-images.githubusercontent.com/21103646/195933155-2bdb58f2-ae3b-4f0d-a032-39b5c340d4cc.svg)](https://user-images.githubusercontent.com/21103646/195933155-2bdb58f2-ae3b-4f0d-a032-39b5c340d4cc.svg)
+[![Shopping List - All](https://user-images.githubusercontent.com/21103646/195933155-2bdb58f2-ae3b-4f0d-a032-39b5c340d4cc.svg)](https://user-images.githubusercontent.com/21103646/195933155-2bdb58f2-ae3b-4f0d-a032-39b5c340d4cc.svg)
 
 
 # Storyboards
@@ -54,9 +54,6 @@ Used to viewing the list of missing ingredients from the storage that are necess
 Here is a flow map showing all the usage flows.
 
 [![Flow Overview](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)
-
-## Home Page
-[![Group 47 - Flow 1](https://user-images.githubusercontent.com/21103646/195942232-9bf34c1c-2d50-4af4-ac2f-80e7c8d496f8.svg)]((https://user-images.githubusercontent.com/21103646/195942232-9bf34c1c-2d50-4af4-ac2f-80e7c8d496f8.svg))
 
 ## Storages
 
