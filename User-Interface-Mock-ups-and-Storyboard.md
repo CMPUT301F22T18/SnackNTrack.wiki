@@ -68,15 +68,15 @@ Here is a flow map showing all the usage flows. Each section will detail what us
 
 **Viewing Ingredients user selection requirements**
 
-Sort by: Dropdown menu (Description, Best Before, Location, Category)
+* Sort by: Dropdown menu (Description, Best Before, Location, Category)
 
 **Adding/Editing Ingredient user input requirements**
-Description: String
-Amount: only accepts integers
-Unit: Dropdown menu (packs, g, kg, mL, L)
-Category: Dropdown menu (Seasonal, Produce, Dairy/Eggs, Meat, Seafood, Snacks, Drinks, Frozen, Natural Foods, Deli, Bakery, Prepared Food, Other)
-Location: Dropdown menu (Pantry, Fridge, Freezer)
-Best Before Date: only accepts date in yyyy-mm-dd format
+* Description: String
+* Amount: only accepts integers
+* Unit: Dropdown menu (packs, g, kg, mL, L)
+* Category: Dropdown menu (Seasonal, Produce, Dairy/Eggs, Meat, Seafood, Snacks, Drinks, Frozen, Natural Foods, Deli, Bakery, Prepared Food, Other)
+* Location: Dropdown menu (Pantry, Fridge, Freezer)
+* Best Before Date: only accepts date in yyyy-mm-dd format
 
 ## Recipes
 
@@ -86,14 +86,14 @@ Best Before Date: only accepts date in yyyy-mm-dd format
 [![Recipes Editing](https://user-images.githubusercontent.com/21103646/195943322-985c08c2-e1fe-478e-b996-d5974d022680.png)](https://user-images.githubusercontent.com/21103646/195943322-985c08c2-e1fe-478e-b996-d5974d022680.png)
 
 **Viewing Recipes user selection requirements**
-Sort by: Dropdown menu (Title, Preparation Time, Number of Servings, Category)
+* Sort by: Dropdown menu (Title, Preparation Time, Number of Servings, Category)
 
 **Adding/Editing Recipe input requirements**
-Title: String
-Amount: only accepts integers
-Number of servings (person icon): only accepts integers, with -/+ buttons decrementing/incrementing by 1
-Preparation Time (clock icon): only accepts integers, with -/+ buttons decrementing/incrementing by 5
-Comments: String
+* Title: String
+* Amount: only accepts integers
+* Number of servings (person icon): only accepts integers, with -/+ buttons decrementing/incrementing by 1
+* Preparation Time (clock icon): only accepts integers, with -/+ buttons decrementing/incrementing by 5
+* Comments: String
 
 ## Meal Plans
 
@@ -105,6 +105,7 @@ Comments: String
 [![Meal Plan Delete](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)
 
 **Adding/Editing Meal Plan input requirements**
-Meal: String
-Number of servings (user): only accepts integers
-Users can add existing recipes or individual ingredients from their storage to the meal plan (both a recipe and ingredient was added in the mock-up).
+
+* Meal: String
+* Number of servings (user): only accepts integers
+* Users can add existing recipes or individual ingredients from their storage to the meal plan (both a recipe and ingredient was added in the mock-up).
