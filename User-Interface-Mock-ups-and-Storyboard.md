@@ -84,6 +84,15 @@ Best Before Date: only accepts date in yyyy-mm-dd format
 
 [![Recipes Editing](https://user-images.githubusercontent.com/21103646/195943322-985c08c2-e1fe-478e-b996-d5974d022680.png)](https://user-images.githubusercontent.com/21103646/195943322-985c08c2-e1fe-478e-b996-d5974d022680.png)
 
+**Viewing Recipes user selection requirements**
+Sort by: Dropdown menu (Title, Preparation Time, Number of Servings, Category)
+
+**Adding/Editing Recipe input requirements**
+Title: String
+Amount: only accepts integers
+Number of servings (person icon): only accepts integers, with -/+ buttons decrementing/incrementing by 1
+Preparation Time (clock icon): only accepts integers, with -/+ buttons decrementing/incrementing by 5
+Comments: String
 
 ## Meal Plans
 
