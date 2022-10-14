@@ -1,3 +1,5 @@
+
+
 # User Interface prototyping tools
 *Figma*
 
@@ -5,7 +7,7 @@
 The app is divided into different sections.
 ## Homepage
 Used to prompt user for which screen to see at the beginning of the app
-
+![Menu (Landing Page)](https://user-images.githubusercontent.com/21103646/195920031-00fb2fbc-f1cd-470f-beb7-26e0c5fadf49.svg)
 
 
 ## Storages
