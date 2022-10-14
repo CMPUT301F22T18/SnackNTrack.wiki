@@ -1,7 +1,7 @@
 # In this page
-1. [Tool(s) used] (#Tool(s)-used)
+1. [Tool(s) used](#tools-used)
 
-# Tool(s) used
+# Tools used
 *Figma*
 
 # Mockups
