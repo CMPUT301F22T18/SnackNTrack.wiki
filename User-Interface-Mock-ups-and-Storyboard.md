@@ -52,4 +52,5 @@ Used to viewing the list of missing ingredients from the storage that are necess
 
 Main flow of the app
 
-<img width="437" alt="image" src="https://user-images.githubusercontent.com/21103646/195934293-ebbe42a2-ce23-473c-bd15-aa35c4886f1d.png">(https://user-images.githubusercontent.com/21103646/195934293-ebbe42a2-ce23-473c-bd15-aa35c4886f1d.png)
+[![Flow Overview]](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)
+
