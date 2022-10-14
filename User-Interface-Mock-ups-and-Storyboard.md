@@ -49,3 +49,7 @@ Used to viewing the list of missing ingredients from the storage that are necess
 
 
 # Storyboards
+
+Main flow of the app
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/21103646/195934293-ebbe42a2-ce23-473c-bd15-aa35c4886f1d.png">(https://user-images.githubusercontent.com/21103646/195934293-ebbe42a2-ce23-473c-bd15-aa35c4886f1d.png)
