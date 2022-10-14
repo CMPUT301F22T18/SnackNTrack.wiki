@@ -1,11 +1,11 @@
 # In this page
 1. [Tool(s) used](#tools-used)
 2. [Mockups](#mockups)
-  2.1. [Home Page](#home-page)
-  2.2. [Storages](#storages)
-  2.3. [Recipes](#recipes)
-  2.4. [Meal Plans](#meal-plans)
-  2.5. [Shopping List](#shopping-list)
+    2.1. [Home Page](#home-page)
+    2.2. [Storages](#storages)
+    2.3. [Recipes](#recipes)
+    2.4. [Meal Plans](#meal-plans)
+    2.5. [Shopping List](#shopping-list)
 3. [Storyboarding](#storyboarding)
 
 # Tools used
