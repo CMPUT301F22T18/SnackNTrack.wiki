@@ -1,12 +1,19 @@
 # In this page
 1. [Tool(s) used](#tools-used)
+2. [Mockups](#mockups)
+2.1. [Home Page](#home-page)
+2.2. [Storages](#storages)
+2.3. [Recipes](#recipes)
+2.4. [Meal Plans](#meal-plans)
+2.5. [Shopping List](#shopping-list)
+3. [Storyboarding](#storyboarding)
 
 # Tools used
 *Figma*
 
 # Mockups
 Related screens from the mockup in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1).
-## Homepage
+## Home Page
 Used to prompt user for which screen to see at the beginning of the app
 
 
