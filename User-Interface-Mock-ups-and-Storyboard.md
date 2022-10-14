@@ -107,5 +107,5 @@ Here is a flow map showing all the usage flows. Each section will detail what us
 **Adding/Editing Meal Plan input requirements**
 
 * Meal: String
-* Number of servings (user): only accepts integers
+* Number of servings (person icon): only accepts integers
 * Users can add existing recipes or individual ingredients from their storage to the meal plan (both a recipe and ingredient was added in the mock-up).
