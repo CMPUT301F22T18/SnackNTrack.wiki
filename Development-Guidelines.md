@@ -50,6 +50,6 @@ We have different kinds of labels for each issue:
 
 We currently have 3 milestones for documentation and 4 milestones for app implementation:
 - For documentation:
-- - abc
+ - abc
 
 ## Conventions
