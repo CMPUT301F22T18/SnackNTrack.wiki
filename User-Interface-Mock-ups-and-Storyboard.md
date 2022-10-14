@@ -55,6 +55,9 @@ Here is a flow map showing all the usage flows.
 
 [![Flow Overview](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)
 
+## Home Page
+[![Group 47 - Flow 1](https://user-images.githubusercontent.com/21103646/195942232-9bf34c1c-2d50-4af4-ac2f-80e7c8d496f8.svg)]((https://user-images.githubusercontent.com/21103646/195942232-9bf34c1c-2d50-4af4-ac2f-80e7c8d496f8.svg))
+
 ## Storages
 
 [![Ingredients Adding](https://user-images.githubusercontent.com/21103646/195939521-4d00e843-06be-4ee8-83ec-2e822827d359.png)](https://user-images.githubusercontent.com/21103646/195939521-4d00e843-06be-4ee8-83ec-2e822827d359.png)
