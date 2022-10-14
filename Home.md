@@ -25,21 +25,31 @@ This page contains development guidelines for the whole project, including step-
 
 # Meeting Minutes
 
+This page contains the links to every team meeting minutes.
+
 [Meeting Minutes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Reference:-Team-Meetings)
 
 # Product Backlog
 
+This link leads to the project board, which manages issues throughout the project. Contains product backlog and other development issues.
+
 [Product Backlog](https://github.com/orgs/CMPUT301F22T18/projects/1)
 
-# Storyboard and Wireframes
+# UI Mockups, Storyboard and Wireframes
+
+This page contains our User Interface Mockups, storyboard, and wireframes.
 
 [Storyboard, Wireframes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/User-Interface-Mock-ups-and-Storyboard)
 
 # CRC Cards
 
+This page contains our CRC Cards, which are the early object-oriented analysis.
+
 [CRC Cards](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/CRC-Cards)
 
 # UML
+
+This page contains our UML Diagram, which is a detailed object-oriented analysis.
 
 [UML](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/UML)
 
