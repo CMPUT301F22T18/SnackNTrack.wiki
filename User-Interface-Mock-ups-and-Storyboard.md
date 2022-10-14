@@ -24,7 +24,7 @@ Used to prompt user for which screen to see at the beginning of the app
 Used for viewing the list of ingredients currently in storage, adding an ingredient to the storage, editing an ingredient's detail, deleting the ingredients from the list
 
 
-![Ingredients - All](https://user-images.githubusercontent.com/21103646/195926358-744a5065-2523-46a0-b3df-fa5caa780cd9.svg)
+[![Ingredients - All](https://user-images.githubusercontent.com/21103646/195926358-744a5065-2523-46a0-b3df-fa5caa780cd9.svg)](https://user-images.githubusercontent.com/21103646/195926358-744a5065-2523-46a0-b3df-fa5caa780cd9.svg)
 
 
 ## Recipes
