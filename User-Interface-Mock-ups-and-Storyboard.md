@@ -65,7 +65,8 @@ Here is a flow map showing all the usage flows. At the end of each section, we d
 
 [![Ingredients Adding](https://user-images.githubusercontent.com/21103646/195939521-4d00e843-06be-4ee8-83ec-2e822827d359.png)](https://user-images.githubusercontent.com/21103646/195939521-4d00e843-06be-4ee8-83ec-2e822827d359.png)
 
-[![Ingredients Editting and Deleting](https://user-images.githubusercontent.com/21103646/195939842-324de5b2-2e97-48b8-9e29-4c6cfe66e7b8.png)](https://user-images.githubusercontent.com/21103646/195939842-324de5b2-2e97-48b8-9e29-4c6cfe66e7b8.png)
+[![Ingredients Editting and Deleting](https://user-images.githubusercontent.com/21103646/195949252-0319cf5a-a010-4842-bb74-cc040a72f182.png)](https://user-images.githubusercontent.com/21103646/195949252-0319cf5a-a010-4842-bb74-cc040a72f182.png)
+
 
 **Viewing Ingredients user selection requirements**
 
