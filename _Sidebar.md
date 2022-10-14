@@ -7,4 +7,4 @@
 - [Storyboard, Wireframes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/User-Interface-Mock-ups-and-Storyboard)
 - [CRC Cards](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/CRC-Cards)
 - [UML](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/UML)
-- [App Demo]()
+- [App Demo](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/App-Demo)
