@@ -24,7 +24,7 @@ Used to prompt user for which screen to see when the user first open the app
 ## Storages
 Used for viewing the list of ingredients currently in storage, adding an ingredient to the storage, editing an ingredient's detail, deleting the ingredients from the list
 
-[![Ingredients - All](https://user-images.githubusercontent.com/21103646/195932086-ccc95f63-3a3d-4c90-b00b-f29b6d4fd366.svg)](https://user-images.githubusercontent.com/21103646/195932086-ccc95f63-3a3d-4c90-b00b-f29b6d4fd366.svg)
+[![Ingredients - All](https://user-images.githubusercontent.com/49659278/195947699-3ac017d6-b949-4632-adb1-0607a53b213d.svg)](https://user-images.githubusercontent.com/49659278/195947699-3ac017d6-b949-4632-adb1-0607a53b213d.svg)
 
 
 
