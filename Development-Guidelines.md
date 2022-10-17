@@ -33,8 +33,7 @@ To ensure code quality and avoid mass confusion, we have decided to adopt some c
 2. Avoid the use of deprecated features.
 3. Avoid lines longer than 80 characters.
 
-*Some of these conventions are taken from those introduced in CMPUT 301 document: [Code Conventions (Schoepp).pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9804862/Code.Conventions.Schoepp.pdf)
-*
+*Some of these conventions are taken from those introduced in CMPUT 301 document: [Code Conventions (Schoepp).pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9804862/Code.Conventions.Schoepp.pdf)*
 
 ## Understanding our Github
 
