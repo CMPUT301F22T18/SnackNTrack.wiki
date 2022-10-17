@@ -21,7 +21,7 @@ Based on specific situations, we might divide our team into smaller teams and co
 
 ## Conventions
 
-To ensure code quality and avoid mass confusion, we have decided to add our code convention. These are to be modified if the situation requires, but until then, all of us adhere to the following:
+To ensure code quality and avoid mass confusion, we have decided to adopt some code conventions. These are to be modified if the situation requires, but until then, all of us adhere to the following:
 1. Order of Class/Interface Declarations:
 - Class/Interface documentation comment (such as Javadoc)
 - Class/Interface statement
@@ -30,7 +30,11 @@ To ensure code quality and avoid mass confusion, we have decided to add our code
 - Instance variables. Order: public, protected, no access modifier, private.
 - Constructors
 - Methods (grouped by functionality rather than scope or accessibility)
-2. In 2019, Google introduced AndroidX, which contains new packages and certain new coding practices. Along with it, some Android methods/features are deprecated, presented in Android Studio with an ugly cross through them. We have agreed not to use such methods/features.
+2. Avoid the use of deprecated features.
+3. Avoid lines longer than 80 characters.
+
+*Some of these conventions are taken from those introduced in CMPUT 301 document: [Code Conventions (Schoepp).pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9804862/Code.Conventions.Schoepp.pdf)
+*
 
 ## Understanding our Github
 
