@@ -22,7 +22,7 @@ Based on specific situations, we might divide our team into smaller teams and co
 ## Conventions
 
 To ensure code quality and avoid mass confusion, we have decided to adopt some code conventions. These are to be modified if the situation requires, but until then, all of us adhere to the following:
-1. Order of Class/Interface Declarations:
+**1. Order of Class/Interface Declarations:**
 - Class/Interface documentation comment (such as Javadoc)
 - Class/Interface statement
 - Class/Interface implementation comment (optional - if necessary)
@@ -30,8 +30,8 @@ To ensure code quality and avoid mass confusion, we have decided to adopt some c
 - Instance variables. Order: public, protected, no access modifier, private.
 - Constructors
 - Methods (grouped by functionality rather than scope or accessibility)
-2. Avoid the use of deprecated features.
-3. Avoid lines longer than 80 characters.
+**2. Avoid the use of deprecated features.**
+**3. Avoid lines longer than 80 characters.**
 
 *Some of these conventions are taken from those introduced in CMPUT 301 document: [Code Conventions (Schoepp).pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9804862/Code.Conventions.Schoepp.pdf)*
 
