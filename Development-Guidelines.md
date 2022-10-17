@@ -23,13 +23,13 @@ Based on specific situations, we might divide our team into smaller teams and co
 
 To ensure code quality and avoid mass confusion, we have decided to add our code convention. These are to be modified if the situation requires, but until then, all of us adhere to the following:
 1. Order of Class/Interface Declarations:
-  - Class/Interface documentation comment (such as Javadoc)
-  - Class/Interface statement
-  - Class/Interface implementation comment (optional - if necessary)
-  - Class (static) variables. Order: public, protected, no access modifier, private.
-  - Instance variables. Order: public, protected, no access modifier, private.
-  - Constructors
-  - Methods (grouped by functionality rather than scope or accessibility)
+- Class/Interface documentation comment (such as Javadoc)
+- Class/Interface statement
+- Class/Interface implementation comment (optional - if necessary)
+- Class (static) variables. Order: public, protected, no access modifier, private.
+- Instance variables. Order: public, protected, no access modifier, private.
+- Constructors
+- Methods (grouped by functionality rather than scope or accessibility)
 2. In 2019, Google introduced AndroidX, which contains new packages and certain new coding practices. Along with it, some Android methods/features are deprecated, presented in Android Studio with an ugly cross through them. We have agreed not to use such methods/features.
 
 ## Understanding our Github
