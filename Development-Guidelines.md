@@ -19,6 +19,10 @@ Based on specific situations, we might divide our team into smaller teams and co
 
 ### Git/Github Work Process
 
+## Conventions
+
+- In 2019, Google introduced AndroidX, which contains new packages and certain new coding practices. Along with it, some Android methods/features are deprecated, presented in Android Studio with an ugly cross through them. We have agreed not to use such methods/features.
+
 ## Understanding our Github
 
 Github is the control center of our project, and we would like everyone, especially developers, to understand it in and out. Remember that status, type, label, and milestones are all used on issues and that we reference issues when those are brought up.
@@ -64,7 +68,3 @@ We currently have 3 milestones for documentation and 4 milestones for app implem
   - ***User Story: Recipes***
   - ***User Story: Meal Plan***
   - ***User Story: Shopping List***
-
-## Conventions
-
-- In 2019, Google introduced AndroidX, which contains new packages and certain new coding practices. Along with it, some Android methods/features are deprecated, presented in Android Studio with an ugly cross through them. We have agreed not to use such methods/features.
