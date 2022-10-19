@@ -10,7 +10,8 @@
 # Standup Progress/Updates, Difficulties
 * Areeba, Charlotte
 	* Uploaded CRC cards to wiki
-* Casper, Purna
+* Casper, Purna, Everyone
+	* Completed as a team in previous meeting
 	* Assigned risk level, points, and half-way checkpoint
 * Duc, Mark
 	* Finished and uploaded all UI mockups and storyboard
@@ -20,16 +21,17 @@
 
 * Crc is our blueprint
 * UMl, code; both teams work together to implement firebase
-* Add tests after classes; 2 people work tgt
+* Add tests after classes; 2 people work together
 
 * Halfway point
 	* Ingredient, Recipe classes
 
 * UML: Areeba, Charlotte
 * Writing Ingredient class: Duc
-* Testing Ingredient class: Mark
+* Testing* Ingredient class: Mark
 * Writing Recipe class: Casper
-* Testing Recipe class: Purna
+* Testing* Recipe class: Purna
+	* *Testing = writing tests
 
 * Hardcode classes first, then in 2nd week, we will make it interactive
 
