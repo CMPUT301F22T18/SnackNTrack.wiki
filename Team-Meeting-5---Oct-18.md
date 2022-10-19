@@ -31,7 +31,7 @@
 * Writing Recipe class: Casper
 * Testing Recipe class: Purna
 
-* Hardcode classes first, then in 2nd week, we will 
+* Hardcode classes first, then in 2nd week, we will make it interactive
 
 # Todos
 * Areeba, Charlotte
