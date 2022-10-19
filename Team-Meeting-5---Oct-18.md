@@ -38,3 +38,5 @@
 	* Finish 80% of UML
 * Casper, Purna, Duc, Mark
 	* Finish 80% of writing classes (UI + adding UI + adding functionality)
+* Casper, Duc
+	* Assigning issues to respective sprints
