@@ -31,6 +31,7 @@
 		* Ensure relationship was mentioned (composition, aggregation, association, etc.), not just straight line
 		* Mention relationship status: One-to-one? One-to-many? 
 		* Whether attributes were private/public/protected
+		* Mention abstractions, inheritance
 
 ## Assigning part
 * UML: Areeba, Charlotte
