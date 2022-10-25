@@ -19,12 +19,26 @@ Based on specific situations, we might divide our team into smaller teams and co
 
 ### Git/GitHub Work Process
 A normal development process will roughly follow these steps:
-1. Obtain your issue number from the project page.
-2. From the `develop` branch, checkout to the new branch with the naming convention of `issues/<your issue number>`. For example, if your issue number is 16 then you need to check out a new branch with the name `issues/16` from `develop` using `git checkout -b issues/16`.
-3. Implement your solution, make sure to commit often, with descriptive commit message. Preferably, address your commit message in the format "Added / Modified / Fixed <functionality, bugs> to <file name(s)>" and elaborate more in the description of the message.
-4. Make sure to continuously update your local `develop` branch, and merge that branch with the branch you are working on to ensure receiving the newest version of the code.
+1. Obtain your issue number from the project page
+2. From the `develop` branch, checkout to the new branch with the naming convention of `issues/<your issue number>`. For example, if your issue number is 16 then you need to check out a new branch with the name `issues/16` from `develop` using `git checkout -b issues/16`
+3. Implement your solution, make sure to commit often, with descriptive commit message. Preferably, address your commit message in the format "Added / Modified / Fixed <functionality, bugs> to <file name(s)>" and elaborate more in the description of the message
+4. Make sure to continuously update your local `develop` branch using `git pull`, and merge that branch with the branch you are working on to ensure receiving the newest version of the code
 5. Once you are happy with your implementation, push your branch to a new branch on GitHub, using `git push origin <your branch name>`
-6. Create a pull request to the remote `develop`
+6. Create a pull request to the remote `develop` with the name of the PR matched the issue title
+7. Give a brief description for the PR (see a template below for PR description)
+8. Tag someone to review your code
+9. The reviewer will have to pull the branch, run the code, test it, then request changes or approved by comment "LGTM!" to the PR
+10. Merge and close your PR, notify the team about the merge
+11. Move on to the next issue
+
+#### Pull Request Template:
+In this PR, I have:
+- Done A
+- Finished B
+- Fixed C
+Note:
+- A only covered D
+- B is only implemented using technology E
 
 ## Conventions
 
