@@ -17,7 +17,14 @@ We conduct weekly sprint meetings with our TA. In every meeting, we answer some 
 
 Based on specific situations, we might divide our team into smaller teams and conduct meetings for those teams. Usually, they are work sessions and do not have a meeting minute.
 
-### Git/Github Work Process
+### Git/GitHub Work Process
+A normal development process will roughly follow these steps:
+1. Obtain your issue number from the project page.
+2. From the `develop` branch, checkout to the new branch with the naming convention of `issues/<your issue number>`. For example, if your issue number is 16 then you need to check out a new branch with the name `issues/16` from `develop` using `git checkout -b issues/16`.
+3. Implement your solution, make sure to commit often, with descriptive commit message. Preferably, address your commit message in the format "Added / Modified / Fixed <functionality, bugs> to <file name(s)>" and elaborate more in the description of the message.
+4. Make sure to continuously update your local `develop` branch, and merge that branch with the branch you are working on to ensure receiving the newest version of the code.
+5. Once you are happy with your implementation, push your branch to a new branch on GitHub, using `git push origin <your branch name>`
+6. Create a pull request to the remote `develop`
 
 ## Conventions
 
