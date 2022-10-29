@@ -2,14 +2,19 @@
 
 This page contains a set of guidelines and conventions for the entire development process. There may be additional points along the way.
 
-## Development Process
+Contents:
+- [Development Process](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#development-process)
+  - [Meetings](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#meetings)
+  - [Git/Github Work Process](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#gitgithub-work-process)
+    - [Pull Request Template](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#pull-request-template)
+- [Conventions](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#conventions)
+- [Understanding our Github](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#understanding-our-github)
+  - [Status](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#status)
+  - [Types](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#types)
+  - [Labels](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#labels)
+  - [Milestones](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#milestones)
 
-Below are some ideas, will finalize later:
-- Everyone will make their own branch, and the pull request will be to the development branch. Duc is the only one touching the main branch.
-- Require review before merging.
-- The use of git rebase is required to avoid messing up the history.
-- The git work process.
-- Process of reporting issues.
+## Development Process
 
 ### Meetings
 
