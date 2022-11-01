@@ -9,17 +9,18 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 - [CRC Maker](https://echeung.me/crcmaker/)
 
 #### Files
-* PDF: [CRC Cards.pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9769822/CRC.Cards.pdf)
-* Images: [CRC_Cards.zip](https://github.com/CMPUT301F22T18/SnackNTrack/files/9769833/CRC_Cards.zip)
+* PDF: [CRC_Cards2.0.pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9914255/CRC_Cards2.0.pdf)
+
+* Images: [CRC_Cards2.zip](https://github.com/CMPUT301F22T18/SnackNTrack/files/9914256/CRC_Cards2.zip)
+
 
 ### Cards
 
-![CRC_ingredient](https://user-images.githubusercontent.com/87864997/195884964-d2e63863-0ecf-4bcc-af6c-11d71bb75cc1.png)
-![CRC_MealPlan](https://user-images.githubusercontent.com/87864997/195885013-a49e29a0-29cc-47cf-9f36-df0a74ba9024.png)
-![CRC_Recipe](https://user-images.githubusercontent.com/87864997/195885014-8b77b4fb-73e4-4c95-a34c-99617edd24fb.png)
-![CRC_RecipeList](https://user-images.githubusercontent.com/87864997/195885016-44be7dd9-8393-4a04-9416-c50185255409.png)
-![CRC_ShoppingList](https://user-images.githubusercontent.com/87864997/195885018-927405b8-4a43-4088-b161-1f307089f0c8.png)
-![CRC_Storagepng](https://user-images.githubusercontent.com/87864997/195885020-e2c62a7d-2930-49ae-b885-8701ca377c60.png)
-
-
+![CRC_ingredient](https://user-images.githubusercontent.com/73365245/199351242-ad12cd93-35d6-487b-bfb0-e4bcc2e571c3.png)
+![CRC_storage](https://user-images.githubusercontent.com/73365245/199351267-0427e204-1ad6-4132-a243-a03ea85fc94b.png)
+![CRC_recipe](https://user-images.githubusercontent.com/73365245/199351280-79b4d2a3-c0ed-47ab-a645-30e0069bf2b9.png)
+![CRC_recipelist](https://user-images.githubusercontent.com/73365245/199351296-c7343131-f741-4cc5-815e-b2ec5553f958.png)
+![CRC_dailyplan](https://user-images.githubusercontent.com/73365245/199351311-c977869b-96cf-42b8-aacf-af71b1220f6b.png)
+![CRC_mealplan](https://user-images.githubusercontent.com/73365245/199351322-d70cf413-48c3-4b1f-b1f2-eae070e907e3.png)
+![CRC_shoppinglist](https://user-images.githubusercontent.com/73365245/199351351-1d2af89c-d64c-416e-a734-66ac844e6686.png)
 
