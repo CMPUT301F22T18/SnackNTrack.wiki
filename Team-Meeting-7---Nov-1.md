@@ -70,7 +70,6 @@ future: merging, shp list
 * Charlotte
 	* Refinining/fixing UML + CRC
 	* Update Part 2 comments
-
 * Duc
 	* Database integration
 	* Add/edit Ingredient fragment
