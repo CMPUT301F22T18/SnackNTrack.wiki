@@ -1,7 +1,7 @@
 # Team Meeting 7 - November 1, 2022
 ## Attendees
 - [x] Areeba
-- [ ] Casper (sent update through Discord)
+- [ ] Casper (sent standup update through Discord)
 - [x] Charlotte
 - [x] Duc
 - [x] Mark
@@ -64,6 +64,7 @@ future: merging, shp list
 
 # Todos
 * UML/CRC fixes: Charlotte
+* Update Part 2 comments: Charlotte
 * Database integration: Duc
 * Add/edit Ingredient fragment: Duc
 * Recipe add/edit fragments: Mark
@@ -72,3 +73,4 @@ future: merging, shp list
 * Testing Recipe fragments: Purna (after Mark finishes fragment)
 * MainActivityMenu: Areeba
 * RecipeActivity: Casper
+* All: Meet Thursday 10pm, check-in + problems + merging, keep pushing
