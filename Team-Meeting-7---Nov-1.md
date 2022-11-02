@@ -76,7 +76,7 @@ future: merging, shp list
 * Mark
 	* Recipe add/edit fragment
 	* UI mock-ups/storyboard refinements/reordering
-	* Testing Ingredient fragments (after Duc finishes fragment)
+	* Testing StorageActivity AND Ingredient fragments (after Duc finishes fragment)
 * Purna
 	* Testing Recipe fragments (after Mark finishes fragment)
 * All
