@@ -1,4 +1,4 @@
-All team meetings/meeting minutes are accessible here.
+All team meetings/meeting minutes are accessible here. Unless otherwise mentioned, minutes are maintained/written by Mark.
 ***
 * [Team Meeting 0 - Sep 30](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-0---Sep-30)
 * [Team Meeting 1 - Oct 4](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-1---Oct-4)
@@ -8,3 +8,6 @@ All team meetings/meeting minutes are accessible here.
 * [Team Meeting 5 - Oct 18](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-5---Oct-18)
 * [Team Meeting 6 - Oct 25](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-6---Oct-25)
 * [Team Meeting 7 - Nov 1](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-7---Nov-1)
+* [Team Meeting 8 - Nov 3](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-7---Nov-3)
+* [Team Meeting 9 - Nov [reading week]]()
+* [Team Meeting 10 - Nov 15]()
