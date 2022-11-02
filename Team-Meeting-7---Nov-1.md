@@ -63,14 +63,22 @@ future: merging, shp list
 * Recipe + RecipeList unit tests
 
 # Todos
-* UML/CRC fixes: Charlotte
-* Update Part 2 comments: Charlotte
-* Database integration: Duc
-* Add/edit Ingredient fragment: Duc
-* Recipe add/edit fragments: Mark
-* UI mockups/storyboard refinements: Mark
-* Storage intent tests: Mark (will finish after Duc finishes fragment)
-* Testing Recipe fragments: Purna (after Mark finishes fragment)
-* MainActivityMenu: Areeba
-* RecipeActivity: Casper
-* All: Meet Thursday 10pm, check-in + problems + merging, keep pushing
+* Areeba
+	* MainActivityMenu
+* Casper
+	* RecipeActivity
+* Charlotte
+	* Refinining/fixing UML + CRC
+	* Update Part 2 comments
+
+* Duc
+	* Database integration
+	* Add/edit Ingredient fragment
+* Mark
+	* Recipe add/edit fragment
+	* UI mock-ups/storyboard refinements/reordering
+	* Testing Ingredient fragments (after Duc finishes fragment)
+* Purna
+	* Testing Recipe fragments (after Mark finishes fragment)
+* All
+	* Meet Thursday 10pm for check-in + problems + merging; keep pushing work
