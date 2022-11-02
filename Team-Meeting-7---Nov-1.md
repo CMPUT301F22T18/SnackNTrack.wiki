@@ -1,7 +1,7 @@
 # Team Meeting 7 - November 1, 2022
 ## Attendees
 - [x] Areeba
-- [ ] Casper (sent standup info through Discord)
+- [ ] Casper (sent update through Discord)
 - [x] Charlotte
 - [x] Duc
 - [x] Mark
