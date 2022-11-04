@@ -7,9 +7,10 @@ Document your object-oriented design using a UML class diagram, including detail
 * [Visual Paradigm](https://online.visual-paradigm.com/)
 
 #### Files
-* PNG: [SnackNTrackUML](https://user-images.githubusercontent.com/73365245/199921443-f10ff70f-407a-4780-9c3a-559c4e09e9f7.png)
+* PNG: [SnackNTrackUML](https://user-images.githubusercontent.com/73365245/200070406-f5805eb6-22af-4764-8a5c-cb42003ed4ee.png)
 
 
 ### Diagram
 
-![SnackNTrackUML](https://user-images.githubusercontent.com/73365245/199921409-376446ce-6612-4533-b1e7-0ca9e134f332.png)
+![SnackNTrackUML](https://user-images.githubusercontent.com/73365245/200070646-26c5ec2f-b9fd-4e3d-9a68-a44c95624b6a.png)
+
