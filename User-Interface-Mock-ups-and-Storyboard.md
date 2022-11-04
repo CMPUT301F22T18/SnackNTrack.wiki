@@ -11,44 +11,15 @@
 # Tools used
 * Figma
 
-# Mockups
-Related screens from the mockup in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/proto/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=5%3A69&starting-point-node-id=5%3A69).
+# Storyboard
+Related screens from the storyboard in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/proto/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=5%3A69&starting-point-node-id=5%3A69).
 Click on the image for full screen.
-## Home Page
-Used to prompt user for which screen to see when the user first open the app
 
-
-![Menu (Landing Page)](https://user-images.githubusercontent.com/21103646/195920031-00fb2fbc-f1cd-470f-beb7-26e0c5fadf49.svg)
-
-
-## Storages
-Used for viewing the list of ingredients currently in storage, adding an ingredient to the storage, editing an ingredient's detail, deleting the ingredients from the list
-
-[![Ingredients - All](https://user-images.githubusercontent.com/49659278/195947699-3ac017d6-b949-4632-adb1-0607a53b213d.svg)](https://user-images.githubusercontent.com/49659278/195947699-3ac017d6-b949-4632-adb1-0607a53b213d.svg)
+[![Storyboard](https://user-images.githubusercontent.com/49659278/200077376-00d0df60-5b18-4f93-8746-716c26b3f1ad.png)](https://user-images.githubusercontent.com/49659278/200077376-00d0df60-5b18-4f93-8746-716c26b3f1ad.png)
 
 
 
-
-## Recipes
-Used for viewing the list of recipes the user made, adding a recipe, editing a recipe, deleting a recipe
-
-[![Recipes - All](https://user-images.githubusercontent.com/21103646/195929454-adf5b650-df8c-42e9-ad1c-97a97d543353.svg)](https://user-images.githubusercontent.com/21103646/195929454-adf5b650-df8c-42e9-ad1c-97a97d543353.svg)
-
-
-## Meal Plans
-Used to viewing the list of meal plans the user made for each day, adding a plan, adding ingredients and recipes into the meal plans, editing a meal plan, deleting a meal plan
-
-[![Meal PlansAll](https://user-images.githubusercontent.com/49659278/195941790-9eecb766-9466-47e7-b674-2d14d9086479.svg)](https://user-images.githubusercontent.com/49659278/195941790-9eecb766-9466-47e7-b674-2d14d9086479.svg)
-
-## Shopping List
-Used to viewing the list of missing ingredients from the storage that are necessary to fulfill a meal plan, noting an ingredient has been bought, and transferring the bought ingredients to the storage.
-
-
-[![Shopping List](https://user-images.githubusercontent.com/49659278/195948368-2cfa6855-6769-4cd7-8219-31345d231250.svg)](https://user-images.githubusercontent.com/49659278/195948368-2cfa6855-6769-4cd7-8219-31345d231250.svg)
-
-
-
-# Storyboards
+# Mockups
 
 ## Flow Overview
 
