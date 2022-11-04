@@ -57,7 +57,7 @@ Like the storyboard, you can click on each image to zoom in and see the flow of 
 
 ## Meal Plans
 
-![Meal Plans](https://user-images.githubusercontent.com/49659278/200079873-862ac194-322c-49b2-b46d-2c6046142211.png)
+[![Meal Plans](https://user-images.githubusercontent.com/49659278/200079873-862ac194-322c-49b2-b46d-2c6046142211.png)](https://user-images.githubusercontent.com/49659278/200079873-862ac194-322c-49b2-b46d-2c6046142211.png)
 
 **Adding/Editing Meal Plan input requirements**
 
