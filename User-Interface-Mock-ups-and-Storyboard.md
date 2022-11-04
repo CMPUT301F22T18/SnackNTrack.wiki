@@ -43,11 +43,8 @@ Click on the image for full screen. Very high-quality image (6MB) available [her
 * Best Before Date: only accepts date in yyyy-mm-dd format
 
 ## Recipes
+[![Recipes](https://user-images.githubusercontent.com/49659278/200079705-21dc8c9e-69ce-42c2-8a49-34a0800c1a69.png)](https://user-images.githubusercontent.com/49659278/200079705-21dc8c9e-69ce-42c2-8a49-34a0800c1a69.png)
 
-[![Recipes Adding](https://user-images.githubusercontent.com/21103646/195941601-e0ee1ba1-b352-48db-aa9c-1824267d437e.png)](https://user-images.githubusercontent.com/21103646/195941601-e0ee1ba1-b352-48db-aa9c-1824267d437e.png)
-
-
-[![Recipes Editing](https://user-images.githubusercontent.com/21103646/195943322-985c08c2-e1fe-478e-b996-d5974d022680.png)](https://user-images.githubusercontent.com/21103646/195943322-985c08c2-e1fe-478e-b996-d5974d022680.png)
 
 **Viewing Recipes user selection requirements**
 * Sort by: Dropdown menu (Title, Preparation Time, Number of Servings, Category)
@@ -61,12 +58,7 @@ Click on the image for full screen. Very high-quality image (6MB) available [her
 
 ## Meal Plans
 
-[![Meal Plans Main](https://user-images.githubusercontent.com/21103646/195944564-732d499e-035a-450b-8080-ea363e77da12.png)](https://user-images.githubusercontent.com/21103646/195944564-732d499e-035a-450b-8080-ea363e77da12.png)
-
-[![Meal Plans Scale](https://user-images.githubusercontent.com/21103646/195944808-eb5a01dc-286c-4cff-8cd4-ba04d0b095e2.png)](https://user-images.githubusercontent.com/21103646/195944808-eb5a01dc-286c-4cff-8cd4-ba04d0b095e2.png)
-
-
-[![Meal Plan Delete](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)](https://user-images.githubusercontent.com/21103646/195944944-48bb1cb2-e2c8-4367-9c43-fccb4d140c45.png)
+![Meal Plans](https://user-images.githubusercontent.com/49659278/200079873-862ac194-322c-49b2-b46d-2c6046142211.png)
 
 **Adding/Editing Meal Plan input requirements**
 
@@ -76,8 +68,9 @@ Click on the image for full screen. Very high-quality image (6MB) available [her
 
 
 ## Shopping List
+[![Shopping List](https://user-images.githubusercontent.com/49659278/200080033-1c668796-27c5-44a9-a241-5eebc46ffd28.png)](https://user-images.githubusercontent.com/49659278/200080033-1c668796-27c5-44a9-a241-5eebc46ffd28.png)
 
-[![Shopping List Flow](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)](https://user-images.githubusercontent.com/21103646/195945659-eaa86de8-5b8b-4774-90c5-fd95fff67baa.png)
+
 **Viewing Shopping List user selection requirements**
 
 * Sort by: Dropdown menu (Description, Category)
