@@ -9,52 +9,52 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 - [CRC Maker](https://echeung.me/crcmaker/)
 
 #### Files
-* PDF: [SnackNTrackCRC.pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9936260/SnackNTrackCRC.pdf)
+* PDF: [SnackNTrackCRC.pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9941824/SnackNTrackCRC.pdf)
 
-
-* Images: [SnackNTrackCRC.zip](https://github.com/CMPUT301F22T18/SnackNTrack/files/9936261/SnackNTrackCRC.zip)
-
+* Images: [SnackNTrackCRC.zip](https://github.com/CMPUT301F22T18/SnackNTrack/files/9941826/SnackNTrackCRC.zip)
 
 
 ### Cards
 
 #### Ingredient Classes
 
-![CRC_ingredient](https://user-images.githubusercontent.com/73365245/199925143-dd7a4af8-0bb1-44a8-a09f-2a525b97ea38.png)
-![CRC_storage](https://user-images.githubusercontent.com/73365245/199925188-30f9d5f0-9d32-4618-9253-334127422b79.png)
-![CRC_storageController](https://user-images.githubusercontent.com/73365245/199925237-119995c1-9801-4d11-ba31-c3a322367da9.png)
-![CRC_storageActivity](https://user-images.githubusercontent.com/73365245/199925255-dc73f706-b36f-4166-8c98-b9da348a6d0d.png)
-![CRC_addIngredientFragment](https://user-images.githubusercontent.com/73365245/199925298-ecb36139-e762-4ae1-9eac-f4f799ac12cc.png)
+![CRC_ingredient](https://user-images.githubusercontent.com/73365245/200067205-9ff6b20f-01f2-4b25-8726-e2ecb95191c5.png)
+![CRC_storage](https://user-images.githubusercontent.com/73365245/200067230-047391ea-02a9-4bc1-b224-a26e9e04e878.png)
+![CRC_storageActivity](https://user-images.githubusercontent.com/73365245/200067251-90440560-36ba-4a62-8007-4ac436518438.png)
+![CRC_storageAdapter](https://user-images.githubusercontent.com/73365245/200069395-6fbafff9-3a53-4a86-882a-8b9df3b2c305.png)
+![CRC_addEditIngredientFragment](https://user-images.githubusercontent.com/73365245/200069416-21c54356-696d-4c58-8277-36c4f87f8347.png)
+![CRC_addEditCustomValue](https://user-images.githubusercontent.com/73365245/200069426-6b08d156-2468-4d9e-ab98-c41af0450a44.png)
 
 
 #### Recipe Classes
 
-![CRC_recipe](https://user-images.githubusercontent.com/73365245/199925405-1a789f72-f81a-4dc2-8f97-5ad0777b008e.png)
-![CRC_recipeList](https://user-images.githubusercontent.com/73365245/199925434-d60d8669-6040-46fe-9be4-9284dd46d091.png)
-![CRC_recipeListController](https://user-images.githubusercontent.com/73365245/199925458-0cb09e52-1850-4834-96dc-70aaa1891701.png)
-![CRC_recipeListActivity](https://user-images.githubusercontent.com/73365245/199925486-fe0d204c-41b5-4d71-a4c5-c7f97253e998.png)
-![CRC_addRecipeFragment](https://user-images.githubusercontent.com/73365245/199925505-8c2682ac-678b-4553-a491-d1fe14dbeaf3.png)
+![CRC_recipe](https://user-images.githubusercontent.com/73365245/200067571-a97fd9da-2e3e-4b06-9fe9-dc32b21110ae.png)
+![CRC_recipeList](https://user-images.githubusercontent.com/73365245/200067589-853b1b33-f766-4a58-aed8-b777b039e6da.png)
+![CRC_recipeListActivity](https://user-images.githubusercontent.com/73365245/200067598-ca23bdb1-98d9-49e8-8c4c-ce35351fa284.png)
+![CRC_recipeListAdapter](https://user-images.githubusercontent.com/73365245/200069508-fd430620-5a31-4c38-adc5-00918d0194e4.png)
+![CRC_addRecipeFragment](https://user-images.githubusercontent.com/73365245/200069536-c1768bde-1a15-4785-b526-697b4fba15df.png)
+![CRC_viewRecipeFragment](https://user-images.githubusercontent.com/73365245/200069548-cc9e50aa-a27f-49f3-b279-7b75ba6a6f88.png)
 
 
 #### Meal Plan Classes
 
-![CRC_mealPlan](https://user-images.githubusercontent.com/73365245/199925573-403ba407-cbaa-4456-a1b8-13c4ccc99c2b.png)
-![CRC_dailyPlan](https://user-images.githubusercontent.com/73365245/199925584-cb4b9cde-bec2-4575-8ac8-f1a69bb477f1.png)
-![CRC_mealPlanController](https://user-images.githubusercontent.com/73365245/199925635-ddee470c-3cd1-42f7-8263-074795c00c79.png)
-![CRC_mealPlanActivity](https://user-images.githubusercontent.com/73365245/199925656-18d371bb-f27d-4758-bb22-3860ac7ac1a5.png)
+![CRC_mealPlan](https://user-images.githubusercontent.com/73365245/200067698-9e00ff87-242a-44a8-8f5c-5f8e98709633.png)
+![CRC_dailyPlan](https://user-images.githubusercontent.com/73365245/200067715-0be9a350-7cef-46e0-9139-56423b3bd117.png)
+![CRC_mealPlanActivity](https://user-images.githubusercontent.com/73365245/200067723-075d6060-2872-46e2-bd26-2e34b36b6dc6.png)
+![CRC_mealPlanAdapter](https://user-images.githubusercontent.com/73365245/200069627-4277dcca-c385-4eed-98f4-e3a9003f9d86.png)
 
 
 #### Shopping List Classes
 
-![CRC_shoppingList](https://user-images.githubusercontent.com/73365245/199925704-8a3b57bf-f310-4697-ad53-d9974bc62373.png)
-![CRC_shoppingListController](https://user-images.githubusercontent.com/73365245/199925731-719d5885-999c-44cd-a112-0500ac029624.png)
-![CRC_shoppingListActivity](https://user-images.githubusercontent.com/73365245/199925739-a34f0179-9d96-4d46-be4b-ec60a6ff113c.png)
+![CRC_shoppingList](https://user-images.githubusercontent.com/73365245/200067784-f366293f-3285-4fd1-89e0-a4e8f5012d70.png)
+![CRC_shoppingListActivity](https://user-images.githubusercontent.com/73365245/200067802-c8f59607-0891-4e08-a8c6-3a16739df9e2.png)
+![CRC_shoppingListAdapter](https://user-images.githubusercontent.com/73365245/200069652-35d1b8fb-62c3-469c-b3ca-ec1429b3c133.png)
 
 
 #### Comparator Classes
 
 ![CRC_ingredientComparator](https://user-images.githubusercontent.com/73365245/199925869-56749368-e3b6-44c6-b7a5-b0f42a188a43.png)
-![CRC_ingredientBDDComparator](https://user-images.githubusercontent.com/73365245/199925885-7700d331-047d-456f-9b95-a8a32700af78.png)
+![CRC_ingredientBBDComparator](https://user-images.githubusercontent.com/73365245/200069689-49c04e08-386a-4e46-bf71-4fe90dd581c1.png)
 ![CRC_ingredientCategoryComparator](https://user-images.githubusercontent.com/73365245/199925904-b268ca4e-555b-4172-b752-e4d5301b2977.png)
 ![CRC_ingredientDescriptionComparator](https://user-images.githubusercontent.com/73365245/199925914-1212602c-d414-4338-8be2-a8c60ad5d80a.png)
 ![CRC_ingredientLocationComparator](https://user-images.githubusercontent.com/73365245/199925922-874fb912-0c7c-410f-8d6e-6a2bf7ebe640.png)
