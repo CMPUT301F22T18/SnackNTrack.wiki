@@ -26,6 +26,7 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 ![CRC_storageActivity](https://user-images.githubusercontent.com/73365245/199925255-dc73f706-b36f-4166-8c98-b9da348a6d0d.png)
 ![CRC_addIngredientFragment](https://user-images.githubusercontent.com/73365245/199925298-ecb36139-e762-4ae1-9eac-f4f799ac12cc.png)
 
+
 #### Recipe Classes
 
 ![CRC_recipe](https://user-images.githubusercontent.com/73365245/199925405-1a789f72-f81a-4dc2-8f97-5ad0777b008e.png)
@@ -34,6 +35,7 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 ![CRC_recipeListActivity](https://user-images.githubusercontent.com/73365245/199925486-fe0d204c-41b5-4d71-a4c5-c7f97253e998.png)
 ![CRC_addRecipeFragment](https://user-images.githubusercontent.com/73365245/199925505-8c2682ac-678b-4553-a491-d1fe14dbeaf3.png)
 
+
 #### Meal Plan Classes
 
 ![CRC_mealPlan](https://user-images.githubusercontent.com/73365245/199925573-403ba407-cbaa-4456-a1b8-13c4ccc99c2b.png)
@@ -41,11 +43,13 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 ![CRC_mealPlanController](https://user-images.githubusercontent.com/73365245/199925635-ddee470c-3cd1-42f7-8263-074795c00c79.png)
 ![CRC_mealPlanActivity](https://user-images.githubusercontent.com/73365245/199925656-18d371bb-f27d-4758-bb22-3860ac7ac1a5.png)
 
+
 #### Shopping List Classes
 
 ![CRC_shoppingList](https://user-images.githubusercontent.com/73365245/199925704-8a3b57bf-f310-4697-ad53-d9974bc62373.png)
 ![CRC_shoppingListController](https://user-images.githubusercontent.com/73365245/199925731-719d5885-999c-44cd-a112-0500ac029624.png)
 ![CRC_shoppingListActivity](https://user-images.githubusercontent.com/73365245/199925739-a34f0179-9d96-4d46-be4b-ec60a6ff113c.png)
+
 
 #### Comparator Classes
 
@@ -54,6 +58,7 @@ Document your initial object-oriented analysis using CRC cards, focusing on the 
 ![CRC_ingredientCategoryComparator](https://user-images.githubusercontent.com/73365245/199925904-b268ca4e-555b-4172-b752-e4d5301b2977.png)
 ![CRC_ingredientDescriptionComparator](https://user-images.githubusercontent.com/73365245/199925914-1212602c-d414-4338-8be2-a8c60ad5d80a.png)
 ![CRC_ingredientLocationComparator](https://user-images.githubusercontent.com/73365245/199925922-874fb912-0c7c-410f-8d6e-6a2bf7ebe640.png)
+
 
 #### Other Classes
 
