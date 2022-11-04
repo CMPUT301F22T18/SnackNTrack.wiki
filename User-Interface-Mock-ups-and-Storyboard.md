@@ -15,8 +15,7 @@
 Related screens from the storyboard in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/proto/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=5%3A69&starting-point-node-id=5%3A69).
 Click on the image for full screen. *Note that image may take a while to load.*
 
-<a href="https://user-images.githubusercontent.com/49659278/200077871-a6278ead-a702-4d9d-8f88-6433b84a8aa2.png"><img width="11007" alt="Storyboard" src="https://user-images.githubusercontent.com/49659278/200077871-a6278ead-a702-4d9d-8f88-6433b84a8aa2.png"></a>
-
+[![Storyboard](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)
 
 # Mockups
 
