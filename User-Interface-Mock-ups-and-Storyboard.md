@@ -1,19 +1,19 @@
 # In this page
 1. [Tool(s) used](#tools-used)
-2. [Mockups](#mockups)
+2. [Storyboard](#storyboard)
+3. [Mockups](#mockups)
     1. [Home Page](#home-page)
     2. [Storages](#storages)
     3. [Recipes](#recipes)
     4. [Meal Plans](#meal-plans)
     5. [Shopping List](#shopping-list)
-3. [Storyboarding](#storyboarding)
 
 # Tools used
 * Figma
 
 # Storyboard
 Related screens from the storyboard in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/proto/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=5%3A69&starting-point-node-id=5%3A69).
-Click on the image for full screen. High-quality image (6MB) available [here](https://user-images.githubusercontent.com/49659278/200078336-3e7d3b28-428a-4caf-ae99-35ea99527390.png).
+Click on the image for full screen. Very high-quality image (6MB) available [here](https://user-images.githubusercontent.com/49659278/200078336-3e7d3b28-428a-4caf-ae99-35ea99527390.png).
 
 [![Storyboard](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)
 
@@ -21,20 +21,13 @@ Click on the image for full screen. High-quality image (6MB) available [here](ht
 
 ## Flow Overview
 
-Here is a flow map showing all the usage flows. At the end of each section, we detail what users can allowed to input/select where user inputs are given.
-
-[![Flow Overview](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)](https://user-images.githubusercontent.com/21103646/195936543-0b58b875-66c2-4266-962a-36f5e13d8c4b.png)
-
 ## Home Page
 
 [![Group 47 - Flow 1](https://user-images.githubusercontent.com/21103646/195944677-edbb201c-b794-40f0-88a3-d07c3869ad2e.svg)](https://user-images.githubusercontent.com/21103646/195944677-edbb201c-b794-40f0-88a3-d07c3869ad2e.svg)
 
 
 ## Storages
-
-[![Ingredients Adding](https://user-images.githubusercontent.com/21103646/195939521-4d00e843-06be-4ee8-83ec-2e822827d359.png)](https://user-images.githubusercontent.com/21103646/195939521-4d00e843-06be-4ee8-83ec-2e822827d359.png)
-
-[![Ingredients Editting and Deleting](https://user-images.githubusercontent.com/21103646/195949252-0319cf5a-a010-4842-bb74-cc040a72f182.png)](https://user-images.githubusercontent.com/21103646/195949252-0319cf5a-a010-4842-bb74-cc040a72f182.png)
+[![Ingredients Storage](https://user-images.githubusercontent.com/49659278/200079414-3685bf1a-9da2-4143-8248-5a2672d8f28e.png)](https://user-images.githubusercontent.com/49659278/200079414-3685bf1a-9da2-4143-8248-5a2672d8f28e.png)
 
 
 **Viewing Ingredients user selection requirements**
