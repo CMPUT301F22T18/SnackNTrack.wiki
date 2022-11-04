@@ -18,8 +18,7 @@ Click on the image for full screen. Very high-quality image (6MB) available [her
 [![Storyboard](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)
 
 # Mockups
-
-## Flow Overview
+Like the storyboard, you can click on each image to zoom in and see the flow of the app, how interactions with the app would work, and what user stories are fulfilled. At the end of each section, we detail what users can allowed to input/select where user inputs are given.
 
 ## Home Page
 
