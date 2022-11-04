@@ -36,9 +36,9 @@ Like the storyboard, you can click on each image to zoom in and see the flow of 
 **Adding/Editing Ingredient user input requirements**
 * Description: String
 * Amount: only accepts integers
-* Unit: Dropdown menu (packs, g, kg, mL, L)
-* Category: Dropdown menu (Seasonal, Produce, Dairy/Eggs, Meat, Seafood, Snacks, Drinks, Frozen, Natural Foods, Deli, Bakery, Prepared Food, Other)
-* Location: Dropdown menu (Pantry, Fridge, Freezer)
+* Unit: Dropdown menu (packs, g, kg, mL, L, other (user can add new units, will be prompted))
+* Category: Dropdown menu (Seasonal, Produce, Dairy/Eggs, Meat, Seafood, Snacks, Drinks, Frozen, Natural Foods, Deli, Bakery, Prepared Food, other (user can add new categories, will be prompted))
+* Location: Dropdown menu (Pantry, Fridge, Freezer, other (user can add new locations, will be prompted))
 * Best Before Date: only accepts date in yyyy-mm-dd format
 
 ## Recipes
@@ -51,6 +51,7 @@ Like the storyboard, you can click on each image to zoom in and see the flow of 
 **Adding/Editing Recipe input requirements**
 * Title: String
 * Amount: only accepts integers
+* Category: Dropdown menu (Breakfast, Lunch, Dinner, other (user can add new categories, will be prompted))
 * Number of servings (person icon): only accepts integers, with -/+ buttons decrementing/incrementing by 1
 * Preparation Time (clock icon): only accepts integers, with -/+ buttons decrementing/incrementing by 5
 * Comments: String
