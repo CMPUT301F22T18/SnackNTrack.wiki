@@ -2,7 +2,7 @@
 ## Attendees
 - [x] Areeba
 - [x] Casper
-- [ ] Charlotte
+- [ ] Charlotte (unable to come, told us in advance)
 - [x] Duc
 - [x] Mark
 - [x] Purna
@@ -59,6 +59,7 @@
 	* Unit tests, intent tests for MealPlan
 * Duc
 	* Finish Authentication
+	* Make google slides for lab demo next week
 * Mark
 	* Finish EditRecipe functionality
 	* Intent tests for RecipeList
