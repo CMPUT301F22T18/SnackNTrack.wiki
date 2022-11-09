@@ -9,5 +9,6 @@ All team meetings/meeting minutes are accessible here. Unless otherwise mentione
 * [Team Meeting 6 - Oct 25](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-6---Oct-25)
 * [Team Meeting 7 - Nov 1](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-7---Nov-1)
 * [Team Meeting 8 - Nov 3](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-8----Nov-3)
-* [Team Meeting 9 - Nov 8]()
+* [Team Meeting 9 - Nov 8](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meeting-9---Nov-8)
 * [Team Meeting 10 - Nov 15]()
+* []()
