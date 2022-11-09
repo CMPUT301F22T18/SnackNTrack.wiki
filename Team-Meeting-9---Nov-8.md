@@ -51,6 +51,7 @@
 
 
 # Todos
+We'll meet again before next lab session (maybe Sunday).
 * Areeba
 	* MealPlan implementation
 * Casper
