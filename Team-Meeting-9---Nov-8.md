@@ -40,7 +40,7 @@
 	* View = related to UI (user interface)
 		* Main: show the 4 sections of the app (Storage, Recipe List, Meal Plans, Shopping List)
 		* Authentication: prompt user for email/password, maybe option for 3rd party login (e.g. sign up w/Google)
-		* Storage, RecipeList, MealPlans, ShoppingList are Fragments to make easily accessible through nav bar
+		* Storage, RecipeList, MealPlans, ShoppingList are Fragments to make easily accessible through main/navigation activity
 			* ViewHolder is how items are presented to user (i.e. RecyclerView)
 			* Want to change Add/Edit Ingredient/Recipe/MealPlan to Activity (e.g. AddEditIngredientActivity) as the options are content-heavy, can justify Activity
 			* Viewing items are now activities (e.g. ViewRecipeActivity, ViewMealPlanActivity) w/the exception of ViewIngredientDialogFragment as ingredient may not have enough info to justify making an Activity
