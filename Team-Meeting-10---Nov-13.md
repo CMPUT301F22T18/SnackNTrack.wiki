@@ -18,7 +18,7 @@
 	* Working on intent tests for MealPlan, DailyPlan
 	* Issues: 
 		* Sorting out methods (e.g. separate testing for adding Ingredient vs adding Recipe)
-			* Will discuss with Areeba who's working on Meal Plan
+			* Will discuss with Areeba since she's working on Meal Plan
 		* Missing androidTest folder for Intent tests
 * Duc
 	* Finished presentation for Tuesday lab
@@ -32,7 +32,7 @@
 * Mark
 	* Turned AddEditRecipeFragment into AddEditRecipeActivity
 	* Will work on editing Recipe ability with same activity
-	* Q: 
+	* Issue with checking if adding Recipe ability works since Casper works on RecipeListFragment
 		* Solution: create a blank activity that can pull up the RecipeList
 * Casper
 	* Turned RecipeListActivity into RecipeListFragment
