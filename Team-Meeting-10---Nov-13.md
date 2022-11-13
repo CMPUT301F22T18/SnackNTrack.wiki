@@ -46,6 +46,7 @@
 * Duc worked on [revised UI mockup](https://www.figma.com/file/pLqVlwKbycCZ8t56mm72iB/Snack'-N'-Track-Revision?node-id=0%3A1), including changed UI and colour scheme (will adjust using team.xml)
 * To replace deprecated use of `Date` Java library, we will use `Calendar` instead
 	* [View this article on how to use `Calendar`](https://www.geeksforgeeks.org/calendar-class-in-java-with-examples/)
+	* [Oracle Java `Calendar` documentation](https://docs.oracle.com/javase/7/docs/api/java/util/Calendar.html)
 	* Note that month integer starts at `0` (e.g. November = `10`)
 ## Database structure
 * In Users collection, document will contain UID (name of doc); and fields: Email, Name; and reference fields to SID, RLID, MPID (StorageID, RecipeListID, MealPlanID)
