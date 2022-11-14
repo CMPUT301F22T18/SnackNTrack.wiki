@@ -37,7 +37,7 @@
 	* Turned RecipeListActivity into RecipeListFragment
 	* Converting to new UI, and Fragment + Adapter is done; just requires testing
 	* Will work on ViewRecipeActivity
-	* Sent message to `resources` channel regarding modification of existing modules that others are working on to "create a whole new fragment/activity to test your part instead" to prevent merge conflicts
+	* **Sent message to `resources` channel regarding modification of existing modules that others are working on to "create a whole new fragment/activity to test your part instead" to prevent merge conflicts**
 
 # During meeting
 * Duc discussed database structure and Firebase use example, based on new structure shown last meeting ([FigJam link](https://www.figma.com/file/qLUJ1KScUwWF39UqPhcpzd/Modules-and-Data-Flow?node-id=3%3A1728))
