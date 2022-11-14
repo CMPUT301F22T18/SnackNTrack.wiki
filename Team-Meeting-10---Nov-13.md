@@ -25,10 +25,9 @@
 	* Working on Authentication, performed live demo
 * Purna
 	* Trying to turn StorageActivity into StorageFragment
-	* Issues:
-		* Problem with passing authentication activity causing issues with testing code 
-			* Solution: To test a specific activity (i.e. bypass MainActivity), ensure that the activity has `android:exported="true"` in the manifest file, then right click on Java file to run
-		* 
+	* Problem with passing authentication activity causing issues with testing code 
+		* Solution: To test a specific activity (i.e. bypass MainActivity), ensure that the activity has `android:exported="true"` in the manifest file, then right click on Java file to run
+		* May require extra help at lab session or another time
 * Mark
 	* Turned AddEditRecipeFragment into AddEditRecipeActivity
 	* Will work on editing Recipe ability with same activity
