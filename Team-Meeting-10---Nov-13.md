@@ -46,7 +46,7 @@
 * To replace deprecated use of `Date` Java library, we will use `Calendar` instead
 	* [View this article on how to use `Calendar`](https://www.geeksforgeeks.org/calendar-class-in-java-with-examples/)
 	* [Oracle Java `Calendar` documentation](https://docs.oracle.com/javase/7/docs/api/java/util/Calendar.html)
-	* Note that month integer starts at `0` (e.g. November = `10`)
+	* Note that month integer starts at `0` (e.g. November = `10` = `NOVEMBER` constant)
 ## Database structure
 * In Users collection, document will contain UID (name of doc); and fields: Email, Name; and reference fields to SID, RLID, MPID (StorageID, RecipeListID, MealPlanID)
 	* Note use of camelCase in field titles
