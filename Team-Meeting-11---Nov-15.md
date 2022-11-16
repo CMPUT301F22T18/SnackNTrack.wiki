@@ -31,10 +31,15 @@
 Other grp: intent test for recipe nav/ingr, layouts for MPs, started shplist e.g. viewsd, lists (blocker)
 
 # During meeting
+* Pause unit/intent testing to finish all user stories
+* Ensure you have your own SnackNTrack account when testing DB
+* Branch convention: People can have their own branch per issue, then merge into module branch (e.g. `issues/1` and `issues/2` merge into `recipe`) then merge the module branch into `develop`
+* Possible problem statement: Reduce food waste; climate change
 * Discussion clarifying MealPlan design
 	* Including on how to use existing RecipeListAdapter and StorageAdapter in MealPlan fragment/activity, including the "Add Recipe" and "Add Ingredient" fragments/etc
 	* Deleting functionality: deleting Ingredient/Recipe from meal plan would delete only from MP database, not from Storage or RecipeList
 	* We can add non-added ingredients/recipes to a meal plan, then add respectively to storage/recipe list
+* Javadoc tag convention: just use `@author`, `@param`, `@return`, `@c`
 * Demo to TA for half-way checkpoint (see more below)
 ## Test demo feedback from TA
 * only one person spoke
@@ -52,21 +57,29 @@ Other grp: intent test for recipe nav/ingr, layouts for MPs, started shplist e.g
 * repetitive
 	* do not state the features, then demo it--do it at the same time
 * 1 person is presenting, another person is demoing on an emulator
-## UI/UX feedback from TA
-* 
-
+## Half-way checkpoint feedback from TA
+Note: our mentor TA only marked some aspects of our project
+### UI
+* Start from sign-in activity for each mockup (i.e. start from main activity)
+* Add activity/fragment number for reference (e.g. show that after adding ingredient, it goes back to list activity)
+* Include swipe, long-press options for delete
+* Have more descriptive labels (e.g. "press (+) add button **to add ingredient**")
+	* Assume client is dumb
+### Tools/Other
+* For meeting mins/standup, include **what you were assigned** and what we have done
+* Integration issue: as demonstrated in our demo, we are integrating enough, e.g. some have coded ShoppingList, MealPlan but have not been implemented in app demo
 
 # Todos
+Get as much done for next lab meet! 12 days left :O
 * Areeba
-	* 
+	* Finish meal plan UI
 * Casper
-	* 
+	* Sorting recipes in RecipeList
 * Charlotte
-	* 
+	* ShoppingList
 * Duc
-	* 
+	* Authentication
 * Mark
-	* 
-	* Intent tests for RecipeListFragment; AddEditRecipeActivity; anything RecipeList related!
+	* Images, ingredients for recipe
 * Purna
-	* 
+	* Fixed UI Wiki and Figma files
