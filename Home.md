@@ -27,7 +27,7 @@ This page contains development guidelines for the whole project, including step-
 
 This page contains the links to every team meeting minutes.
 
-[Meeting Minutes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Reference:-Team-Meetings)
+[Meeting Minutes](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Team-Meetings)
 
 # Product Backlog
 
