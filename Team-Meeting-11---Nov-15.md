@@ -9,7 +9,7 @@
 
 # Standup Progress/Updates, Difficulties
 * Areeba
-	* Meal Plan visuals 
+	* Meal Plan implementation and visuals
 	* Working on pulling recipes/ingredients from database to add to a meal plan
 * Charlotte
 	* Unit tests for MealPlan and DailyPlan
@@ -72,7 +72,7 @@ Note: our mentor TA only marked some aspects of our project
 # Todos
 Get as much done for next lab meet! 12 days left :O
 * Areeba
-	* Finish meal plan UI
+	* Finish meal plan
 * Casper
 	* Sorting recipes in RecipeList
 * Charlotte
