@@ -66,6 +66,39 @@ To ensure code quality and avoid mass confusion, we have decided to adopt some c
 
 *Some of these conventions are taken from those introduced in CMPUT 301 document: [Code Conventions (Schoepp).pdf](https://github.com/CMPUT301F22T18/SnackNTrack/files/9804862/Code.Conventions.Schoepp.pdf)*
 
+### How to write your Javadoc
+
+While developing this app, we are required to write javadoc for every java file, including Activities, Fragments, and Tests. Some of the tags we will be skipping are `@see` (too complicated), `@link` (too messy), `@version` (we only have 1 version), and `@deprecated` (also because we only have 1 version). Below is a brief guide. If you don't know how to write descriptions properly, hoover your mouse over any not-user-defined class or method in your Java file and see how they wrote.
+
+When documenting classes, we shall only be using `@author`.
+
+```java
+// for documenting classes
+/**
+ * "Class description"
+ * @author "name of the author - use real name"
+ */
+public class Example {
+    ...
+}
+```
+
+When documenting methods, we shall be using `@param`, `@return`, and `@throws`.
+
+```java
+/**
+ * "Method description"
+ * @param x1 "description for x1"
+ * @param x2 "description for x2"
+ * @return i "description of the return"
+ * @throws "what exception does it throw, in what case?"
+ */
+public int Example(int x1, String x2) throws SomeException {
+    ...
+    return i;
+}
+```
+
 ## Understanding our Github
 
 Github is the control center of our project, and we would like everyone, especially developers, to understand it in and out. Remember that status, type, label, and milestones are all used on issues and that we reference issues when those are brought up.
