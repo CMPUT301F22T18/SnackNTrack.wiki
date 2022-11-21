@@ -8,6 +8,7 @@ Contents:
   - [Git/Github Work Process](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#gitgithub-work-process)
     - [Pull Request Template](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#pull-request-template)
 - [Conventions](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#conventions)
+  - [How to write your javadoc](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#how-to-write-your-javadoc)
 - [Understanding our Github](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#understanding-our-github)
   - [Status](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#status)
   - [Types](https://github.com/CMPUT301F22T18/SnackNTrack/wiki/Development-Guidelines#types)
