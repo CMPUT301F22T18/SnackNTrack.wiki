@@ -69,7 +69,7 @@ To ensure code quality and avoid mass confusion, we have decided to adopt some c
 
 ### How to write your Javadoc
 
-While developing this app, we are required to write javadoc for every java file, including Activities, Fragments, and Tests. Some of the tags we will be skipping are `@see` (too complicated), `@link` (too messy), `@version` (we only have 1 version), and `@deprecated` (also because we only have 1 version). Below is a brief guide. If you don't know how to write descriptions properly, hoover your mouse over any not-user-defined class or method in your Java file and see how they wrote.
+While developing this app, we are required to write javadoc for every java file, including Activities, Fragments, and Tests. Some of the tags we will be skipping are `@see` (too complicated), `@link` (too messy), `@version` and `@since` (we only have 1 version), and `@deprecated` (also because we only have 1 version). Below is a brief guide. If you don't know how to write descriptions properly, hoover your mouse over any not-user-defined class or method in your Java file and see how they wrote.
 
 When documenting classes, we shall only be using `@author`.
 
