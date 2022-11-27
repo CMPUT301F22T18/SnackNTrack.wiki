@@ -41,7 +41,7 @@
 * Main concern is to finish app, then polish UML and storyboard
 * Working on getting past blockers
 	* Duc to Areeba: At this point, make a new adapter if old adapter is not being useful
-	* Casper to Mark: Change use of newInstance(recipeList) method in recipeListFragment
+	* Casper to Mark: Examine use of newInstance(recipeList) method in recipeListFragment
 * Duc will show new UI
 	* Questions and answers
 * Duc will also show firebase
