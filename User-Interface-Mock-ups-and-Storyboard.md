@@ -42,8 +42,11 @@ Add Ingredient Options:
 * Best Before Date: only accepts date in yyyy-mm-dd format
 
 ## Recipes
-[![Recipes](https://user-images.githubusercontent.com/49659278/200079705-21dc8c9e-69ce-42c2-8a49-34a0800c1a69.png)](https://user-images.githubusercontent.com/49659278/200079705-21dc8c9e-69ce-42c2-8a49-34a0800c1a69.png)
-
+<img width="933" alt="Screen Shot 2022-11-28 at 1 22 38 PM" src="https://user-images.githubusercontent.com/38049654/204373466-e979a9c2-08f1-41d1-b1ea-aef8a9ff7fb1.png">
+Add/Edit Options:
+<img width="775" alt="Screen Shot 2022-11-28 at 1 24 53 PM" src="https://user-images.githubusercontent.com/38049654/204373863-afccece8-a098-41e3-b4ee-61e5cd519871.png">
+Delete Options:
+<img width="195" alt="Screen Shot 2022-11-28 at 1 26 02 PM" src="https://user-images.githubusercontent.com/38049654/204374017-69fc0acb-b5dc-47ee-8730-33b92de0ad43.png">
 
 **Viewing Recipes user selection requirements**
 * Sort by: Dropdown menu (Title, Preparation Time, Number of Servings, Category)
@@ -57,8 +60,7 @@ Add Ingredient Options:
 * Comments: String
 
 ## Meal Plans
-
-[![Meal Plans](https://user-images.githubusercontent.com/49659278/200079873-862ac194-322c-49b2-b46d-2c6046142211.png)](https://user-images.githubusercontent.com/49659278/200079873-862ac194-322c-49b2-b46d-2c6046142211.png)
+<img width="897" alt="Screen Shot 2022-11-28 at 1 26 37 PM" src="https://user-images.githubusercontent.com/38049654/204374133-6c790cfa-096b-43e5-bff3-c610c3ba430d.png">
 
 **Adding/Editing Meal Plan input requirements**
 
@@ -68,11 +70,13 @@ Add Ingredient Options:
 
 
 ## Shopping List
-[![Shopping List](https://user-images.githubusercontent.com/49659278/200080033-1c668796-27c5-44a9-a241-5eebc46ffd28.png)](https://user-images.githubusercontent.com/49659278/200080033-1c668796-27c5-44a9-a241-5eebc46ffd28.png)
-
+<img width="455" alt="Screen Shot 2022-11-28 at 1 28 02 PM" src="https://user-images.githubusercontent.com/38049654/204374448-b409175f-f5f9-4bac-913d-932355c77a6a.png">
 
 **Viewing Shopping List user selection requirements**
 
 * Sort by: Dropdown menu (Description, Category)
 * Users do not add items/ingredients directly to shopping list. Items appear on the shopping list based on the user’s meal plans and storage (i.e., items on list are items that the user needs to buy to fulfill their meal plans).
 * “Add to storages” button is usable when user checks items off their shopping list.
+
+## My Account Option
+<img width="910" alt="Screen Shot 2022-11-28 at 1 28 59 PM" src="https://user-images.githubusercontent.com/38049654/204374567-ca284223-7a63-48a2-8df9-bb48e8f13898.png">
