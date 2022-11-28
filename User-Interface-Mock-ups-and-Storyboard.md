@@ -13,9 +13,10 @@
 
 # Storyboard
 Related screens from the storyboard in [the Figma file](https://www.figma.com/file/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=0%3A1). Interactive design can be accessed from [this link](https://www.figma.com/proto/TzmDTkUg3adeNMLtiX0BXp/SnackNTrack?node-id=5%3A69&starting-point-node-id=5%3A69).
-Click on the image for full screen. Very high-quality image (6MB) available [here](https://user-images.githubusercontent.com/49659278/200078336-3e7d3b28-428a-4caf-ae99-35ea99527390.png).
+Click on the image for full screen. Very high-quality image (6MB) available [here](https://user-images.githubusercontent.com/49659278/200078336-3e7d3b28-428a-4caf-ae99-35ea99527390.p
+<img width="689" alt="Screen Shot 2022-11-28 at 11 56 28 AM" src="https://user-images.githubusercontent.com/38049654/204358927-e5ad4a36-75db-421d-badf-cd51b7667cca.png">
+ng).
 
-[![Storyboard](https://user-images.githubusercontent.com/49659278/200078227-c27faefa-601c-4601-a0c6-31befdfdecb3.png)]
 
 # Mockups
 Like the storyboard, you can click on each image to zoom in and see the flow of the app, how interactions with the app would work, and what user stories are fulfilled. At the end of each section, we detail what users can allowed to input/select where user inputs are given.
