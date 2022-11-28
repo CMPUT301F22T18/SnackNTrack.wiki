@@ -20,9 +20,8 @@ Click on the image for full screen. Very high-quality image (6MB) available
 # Mockups
 Like the storyboard, you can click on each image to zoom in and see the flow of the app, how interactions with the app would work, and what user stories are fulfilled. At the end of each section, we detail what users can allowed to input/select where user inputs are given.
 
-## Home Page
-
-[![Group 47 - Flow 1](https://user-images.githubusercontent.com/21103646/195944677-edbb201c-b794-40f0-88a3-d07c3869ad2e.svg)](https://user-images.githubusercontent.com/21103646/195944677-edbb201c-b794-40f0-88a3-d07c3869ad2e.svg)
+## Authentication and Home Page 
+<img width="956" alt="Screen Shot 2022-11-28 at 1 05 07 PM" src="https://user-images.githubusercontent.com/38049654/204370527-93706664-3d10-4fb9-93b9-09ed78ca7532.png">
 
 
 ## Storages
