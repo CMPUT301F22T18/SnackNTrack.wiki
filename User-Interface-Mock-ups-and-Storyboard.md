@@ -27,7 +27,7 @@ Like the storyboard, you can click on each image to zoom in and see the flow of 
 ## Storages
 <img width="950" alt="Screen Shot 2022-11-28 at 1 17 15 PM" src="https://user-images.githubusercontent.com/38049654/204372563-e8201242-957c-440c-939a-1a89fbaebeeb.png">
 Add Ingredient Options:
-![](file:///var/folders/q4/_7034j5d1ggbbj_wlzldxqhc0000gn/T/TemporaryItems/NSIRD_screencaptureui_Fo4rgQ/Screen%20Shot%202022-11-28%20at%201.18.43%20PM.png) 
+<img width="928" alt="Screen Shot 2022-11-28 at 1 20 39 PM" src="https://user-images.githubusercontent.com/38049654/204373140-6b5e28ca-d98c-40f1-a039-53af6806c860.png">
 
 **Viewing Ingredients user selection requirements**
 
