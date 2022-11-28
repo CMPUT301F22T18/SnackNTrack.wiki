@@ -12,5 +12,5 @@ Document your object-oriented design using a UML class diagram, including detail
 
 ### Diagram
 
-![SnackNTrackUML](https://user-images.githubusercontent.com/73365245/200070646-26c5ec2f-b9fd-4e3d-9a68-a44c95624b6a.png)
 
+![UML3](https://user-images.githubusercontent.com/94215238/204397304-2e6c573e-295f-4f49-ab62-f160109a4451.png)
