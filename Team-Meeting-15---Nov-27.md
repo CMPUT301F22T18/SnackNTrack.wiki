@@ -36,17 +36,10 @@
 * Charlotte: Working on shopping list branch but cannot test since there is no meal plan merged yet
 	* Duc, Areeba: you can merge but your MPs should be pulled from DB
 * Areeba: Firestore questions (referencing ID from recently created doc), answered by Duc
-* 
-
-* matierial design
-	* vector asset > 
 
 * Try not to make big PRs, let's merge to develop
 * Deadline to push: 12pm
 
-document associated w/UID (..getUser()), collection of recipe -> recipe doc -> ingredients collection
-use empty array
-add snapshotlistener to 
 
 # Todos
 * Areeba
