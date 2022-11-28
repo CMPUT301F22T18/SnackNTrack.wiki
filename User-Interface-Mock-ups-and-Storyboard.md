@@ -24,7 +24,7 @@ Like the storyboard, you can click on each image to zoom in and see the flow of 
 The user can click on the one of the five options in the navigation bar to go the to respective section.
 
 ## Storages
-<img width="950" alt="Screen Shot 2022-11-28 at 1 17 15 PM" src="https://user-images.githubusercontent.com/38049654/204372563-e8201242-957c-440c-939a-1a89fbaebeeb.png">
+<img width="968" alt="Screen Shot 2022-11-28 at 3 01 39 PM" src="https://user-images.githubusercontent.com/38049654/204390238-e3531a31-4d1f-47b6-acc0-4320d492c865.png">
 Add Ingredient Options:
 <img width="928" alt="Screen Shot 2022-11-28 at 1 20 39 PM" src="https://user-images.githubusercontent.com/38049654/204373140-6b5e28ca-d98c-40f1-a039-53af6806c860.png">
 
@@ -41,7 +41,7 @@ Add Ingredient Options:
 * Best Before Date: only accepts date in yyyy-mm-dd format
 
 ## Recipes
-<img width="933" alt="Screen Shot 2022-11-28 at 1 22 38 PM" src="https://user-images.githubusercontent.com/38049654/204373466-e979a9c2-08f1-41d1-b1ea-aef8a9ff7fb1.png">
+<img width="968" alt="Screen Shot 2022-11-28 at 3 12 35 PM" src="https://user-images.githubusercontent.com/38049654/204391878-7331a1c0-b240-4285-9517-ab4a6cbd5d1c.png">
 
 Add/Edit Options:
 <img width="775" alt="Screen Shot 2022-11-28 at 1 24 53 PM" src="https://user-images.githubusercontent.com/38049654/204373863-afccece8-a098-41e3-b4ee-61e5cd519871.png">
@@ -62,7 +62,7 @@ Delete Options:
 * Comments: String
 
 ## Meal Plans
-<img width="897" alt="Screen Shot 2022-11-28 at 1 26 37 PM" src="https://user-images.githubusercontent.com/38049654/204374133-6c790cfa-096b-43e5-bff3-c610c3ba430d.png">
+<img width="874" alt="Screen Shot 2022-11-28 at 3 13 09 PM" src="https://user-images.githubusercontent.com/38049654/204391957-fa942dae-eb0c-486c-bdf9-5e22ade7ac9e.png">
 
 **Adding/Editing Meal Plan input requirements**
 
@@ -72,7 +72,7 @@ Delete Options:
 
 
 ## Shopping List
-<img width="455" alt="Screen Shot 2022-11-28 at 1 28 02 PM" src="https://user-images.githubusercontent.com/38049654/204374448-b409175f-f5f9-4bac-913d-932355c77a6a.png">
+<img width="579" alt="Screen Shot 2022-11-28 at 3 17 56 PM" src="https://user-images.githubusercontent.com/38049654/204392682-e34e81ba-5cb7-4e40-8fda-c1f35146ef90.png">
 
 **Viewing Shopping List user selection requirements**
 
