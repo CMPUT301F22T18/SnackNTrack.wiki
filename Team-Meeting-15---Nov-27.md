@@ -5,7 +5,7 @@
 - [x] Charlotte
 - [x] Duc
 - [x] Mark
-- [ ] Purna (could not attend)
+- [ ] Purna (could not attend but told earlier)
 
 # Standup Progress/Updates, Difficulties
 * Areeba
